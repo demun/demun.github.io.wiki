@@ -7,6 +7,7 @@
 
 ## 설치
 
+
 ```shell
 npm install --save-dev time-grunt
 ```
@@ -17,7 +18,7 @@ npm install --save-dev time-grunt
 ```javascript
 // Gruntfile.js 
 module.exports = function (grunt) {
-    // require it at the top and pass in the grunt instance 
+    // 이것은 상위에 요구되며, 그런트 인스턴스로 전달한다.
     require('time-grunt')(grunt);
  
     grunt.initConfig();
@@ -30,7 +31,6 @@ module.exports = function (grunt) {
 
 타이밍 통계를 수집할 경우, 콜백에 전달합니다.
 
-If you want to collect the timing stats for your own use, pass in a callback:
 
 ```javascript
 require('time-grunt')(grunt, function (stats, done) {

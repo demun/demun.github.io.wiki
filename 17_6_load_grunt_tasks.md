@@ -90,11 +90,15 @@ require('load-grunt-tasks')(grunt, {pattern: ['grunt-contrib-*', 'grunt-shell']}
 require('load-grunt-tasks')(grunt, {pattern: ['grunt-contrib-*', '!grunt-contrib-coffee']});
 ```
 
+
+
 #### `package.json` 의 사용자 지정 경로로 설정
 
 ```javascript
 require('load-grunt-tasks')(grunt, {config: '../package'});
 ```
+
+
 
 #### `devDependencies` 에서만 로드
 
@@ -102,11 +106,15 @@ require('load-grunt-tasks')(grunt, {config: '../package'});
 require('load-grunt-tasks')(grunt, {scope: 'devDependencies'});
 ```
 
+
+
 #### `devDependencies` 와 `dependencies` 에서만 로드
 
 ```javascript
 require('load-grunt-tasks')(grunt, {scope: ['devDependencies', 'dependencies']});
 ```
+
+
 
 #### 사용중인 모든 옵션
 
@@ -117,6 +125,9 @@ require('load-grunt-tasks')(grunt, {
     scope: 'devDependencies'
 });
 ```
+
+***
+
 
 
 ### 옵션
