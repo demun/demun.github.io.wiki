@@ -1,10 +1,11 @@
-# 2.Grunt 소개
+# Grunt 소개
 
 
 [Grunt 홈페이지](http://gruntjs.com/)
 
 [Grunt 번역](http://gruntjs-kr.herokuapp.com/)
 
+[demun](http://demun.tistory.com/)
 
 
 ---
@@ -116,7 +117,7 @@ Gruntfile의 내부 구성요소입니다.
 아래는 `Gruntfile.js` 의 아주 간단한 예제입니다.
 
 
-```javascript
+```shell
 module.exports = function(grunt) {
 
   // 프로젝트 환경설정.
@@ -193,3 +194,4 @@ module.exports = function(grunt) {
 
 };
 ```
+
