@@ -1,4 +1,6 @@
-# [grunt-contrib-jshint](https://www.npmjs.com/package/grunt-contrib-jshint)
+# grunt-contrib-jshint
+
+[grunt-contrib-jshint 원문](https://github.com/gruntjs/grunt-contrib-jshint)
 
 `JSHint` 로 파일을 검증합니다.
 

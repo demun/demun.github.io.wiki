@@ -1,6 +1,6 @@
 # time-grunt
 
-[time-grunt](https://www.npmjs.com/package/time-grunt)
+[time-grunt 원문](https://github.com/sindresorhus/time-grunt)
 
 그런트 작업의 경과된 시간을 표시합니다.
 

@@ -1,6 +1,6 @@
-# grunt-contrib-connect 
+# grunt-contrib-connect
 
-[https://github.com/gruntjs/grunt-contrib-connect](https://github.com/gruntjs/grunt-contrib-connect)
+[grunt-contrib-connect 원문](https://github.com/gruntjs/grunt-contrib-connect)
 
 connect web server를 시작 합니다.
 

@@ -1,6 +1,6 @@
 # grunt-contrib-watch
 
-[grunt-contrib-watch](https://www.npmjs.com/package/grunt-contrib-watch)
+[grunt-contrib-watch 원문](https://github.com/gruntjs/grunt-contrib-watch)
 
 변경 또는 삭제,  파일 패턴이 추가 될 때마다 감시하여 미리 정의된 작업을 실행
 

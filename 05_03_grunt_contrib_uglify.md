@@ -1,4 +1,6 @@
-# [grunt-contrib-uglify](https://www.npmjs.com/package/grunt-contrib-uglify)
+# grunt-contrib-uglify
+
+[grunt-contrib-uglify 원문](https://github.com/gruntjs/grunt-contrib-uglify)
 
 `UglifyJS` 는 파일을 작게 만듭니다.
 

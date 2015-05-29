@@ -1,4 +1,6 @@
-# [grunt-contrib-imagemin](https://www.npmjs.com/package/grunt-contrib-imagemin)
+# grunt-contrib-imagemin
+
+[grunt-contrib-imagemin 원문](https://github.com/gruntjs/grunt-contrib-imagemin)
 
 Minify images
 

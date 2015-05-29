@@ -1,8 +1,9 @@
 # grunt-concurrent
 
+[grunt-concurrent 원문](https://github.com/sindresorhus/grunt-concurrent)
+
 그런트 작업을 동시에 실행합니다.
 
-[grunt-concurrent](https://www.npmjs.com/package/grunt-concurrent)
 
 ![grunt-concurrent image](https://raw.githubusercontent.com/sindresorhus/grunt-concurrent/master/screenshot.png)
 

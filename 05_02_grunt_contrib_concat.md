@@ -1,4 +1,6 @@
-# [grunt-contrib-concat](https://www.npmjs.com/package/grunt-contrib-concat)
+# grunt-contrib-concat
+
+[grunt-contrib-concat 원문](https://github.com/gruntjs/grunt-contrib-concat)
 
 파일 연결하기
 

@@ -3,9 +3,10 @@
 
 [Grunt 홈페이지](http://gruntjs.com/)
 
-[Grunt 번역](http://gruntjs-kr.herokuapp.com/)
+[Grunt 홈페이지 번역](http://gruntjs-kr.herokuapp.com/)
 
-[demun](http://demun.tistory.com/)
+[Grunt 플러그인 저장소](https://github.com/gruntjs/)
+
 
 
 ---
@@ -45,36 +46,36 @@ grunt 는 프로젝트 자동화를 위한 `task(작업)` 단위로 실행되는
 
 ## 설치
 
-`Grunt`와 `Grunt 플러그인`의 설치와 관리는 `npm` 을 통해서 한다. 
-`npm`은 `Node.js`의 패키지 메니징 도구다.
+`Grunt`와 `Grunt 플러그인`의 설치와 관리는 `npm` 을 통해서 합니다. 
+`npm`은 `Node.js`의 패키지 메니징 도구입니다.
 
-`Node.js` 를 먼저 설치해야 한다.
+`Node.js` 를 먼저 설치해야 합니다.
 
 [Node.js](https://nodejs.org/) 설치
 
-`Grunt`를 사용하려면 먼저 콘솔 어디서나 실행할 수 있는 `Grunt's Command line interface (CLI)`를 설치해야 한다.
+`Grunt`를 사용하려면 먼저 콘솔 어디서나 실행할 수 있는 `Grunt's Command line interface (CLI)`를 설치해야 합니다.
 
 ```shell
 npm install -g grunt-cli
 ```
 
-`grunt-cli`를 설치하면, 여러분의 시스템 경로에 `grunt`란 커멘드가 자동으로 추가해서, 어느 디렉터리에서나 `grunt`를 사용할 수 있게 된다.
+`grunt-cli`를 설치하면, 여러분의 시스템 경로에 `grunt`란 커멘드가 자동으로 추가해서, 어느 디렉터리에서나 `grunt`를 사용할 수 있게 됩니다.
 
 
-`Grunt CLI`의 역할은 그저 `Gruntflie`이라는 파일이 있는 위치에 설치된 `Grunt`를 찾아서 실행하는 것이다.
+`Grunt CLI`의 역할은 그저 `Gruntflie`이라는 파일이 있는 위치에 설치된 `Grunt`를 찾아서 실행하는 것입니다.
 
 
 
 
 ### 프로젝트 시작
 
-프로젝트를 시작할 때는 `package.json`과 `Grunfile`라는 파일이 있어야 한다.
+프로젝트를 시작할 때는 `package.json`과 `Grunfile`라는 파일이 있어야 합니다.
 
 `package.json` : 이 파일은 해당 프로젝트를 npm 모듈로 npm에 퍼블리싱할 때 사용하는 메타데이터 저장 파일이다. 
-프로젝트에 필요한 grunt와 grunt 플러그인들은 이 파일의 devDependencies라는 항목에 나열한다.
+프로젝트에 필요한 grunt와 grunt 플러그인들은 이 파일의 devDependencies라는 항목에 나열합니다.
 
-`Gruntfile` : 이 파일의 이름은 `Gruntfile.js`이거나 `Gruntfile.coffee`이다. 
-task를 설정하거나 정의하고 Grunt 플러그인을 불러오는데 사용한다.
+`Gruntfile` : 이 파일의 이름은 `Gruntfile.js`이거나 `Gruntfile.coffee` 입니다. 
+task를 설정하거나 정의하고 Grunt 플러그인을 불러오는데 사용합니다
 
 
 
@@ -82,18 +83,18 @@ task를 설정하거나 정의하고 Grunt 플러그인을 불러오는데 사�
 
 #### package.json, Gruntfile.js 생성
 
-폴더를 생성한후 폴더안에서 커맨드창을 실행한후 `npm init` 명령어를 친다.
+폴더를 생성한후 폴더안에서 커맨드창을 실행한후 `npm init` 명령어를 칩니다.
 
-여기 예제에서는 폴더이름을 `GruntTest-1` 이라고 생성하고 `npm init` 을 친다.
+여기 예제에서는 폴더이름을 `GruntTest-1` 이라고 생성하고 `npm init` 을 칩니다.
 
 ```shell
 npm init
 ```
 
-그럼, `name` , `version` , `description` , `main` , `scripts` .... 을 물어오며 엔터만 치면 자동으로 `package.json` 이 생성된다.
+그럼, `name` , `version` , `description` , `main` , `scripts` .... 을 물어오며 엔터만 치면 자동으로 `package.json` 이 생성됩니다.
 
 
-빈 자바스크립트 파일인 `Gruntfile.js` 도 생성해준다.
+빈 자바스크립트 파일인 `Gruntfile.js` 도 생성해줍니다.
 
 
 > github 사이트의 `GruntTest-1` 의 경우 예제를 위해서 저장소를 만들고 `clone` 을 해서 `package.json` 파일에 `bugs` , `homepage` 등이 자동으로 생성이 됐다.
@@ -147,38 +148,38 @@ module.exports = function(grunt) {
   // 가) 플러그인 설정
     
     // 1. html task
-    // htmlhint : html 구문검사
-    // includes : html 에서 인클루드를 사용할 수 있게 해줌.
+    // grunt-htmlhint: html 구문검사
+    // grunt-includes : html 에서 인클루드를 사용할 수 있게 해줌.
     
     
     // 2. css task
-    // less : css 확장언어로써 css를 만들어줌.
-    // csslint : css 구문검사
-    // autoprefixer : 크로스브라우징에 맞게 벤더프리픽스 삽입
-    // csscomb : css 를 우선순위에 맞게 정렬해주는 도구
-    // cssmin : css 최적화를 위해 css 압축
+    // grunt-contrib-less : css 확장언어로써 css를 만들어줌.
+    // grunt-contrib-csslint : css 구문검사
+    // grunt-autoprefixer : 크로스브라우징에 맞게 벤더프리픽스 삽입
+    // grunt-csscomb : css 를 우선순위에 맞게 정렬해주는 도구
+    // grunt-contrib-cssmin : css 최적화를 위해 css 압축
     
     
     // 3. javascript task
-    // jshint : 자바스크립트 구문검사
-    // concat : 자바스크립트 파일 합침
-    // uglify : 자바스크립트 압축
+    // grunt-contrib-jshint : 자바스크립트 구문검사
+    // grunt-contrib-concat : 자바스크립트 파일 합침
+    // grunt-contrib-uglify : 자바스크립트 압축
     
     
     // 4. others task
-    // clean : 폴더 및 파일 삭제
-    // copy : 폴더 및 파일 복사
-    // imagemin : 이미지 최적화
+    // grunt-contrib-clean : 폴더 및 파일 삭제
+    // grunt-contrib-copy : 폴더 및 파일 복사
+    // grunt-contrib-imagemin : 이미지 최적화
     
     
     // 5. watch task
-    // watch : 변경된 작업파일 실시간 동기화
-    // connect : 로컬 서버를 통해 브라우져로 확인
+    // grunt-contrib-watch : 변경된 작업파일 실시간 동기화
+    // grunt-contrib-connect : 로컬 서버를 통해 브라우져로 확인
     
     
     // 6. 최적화
-    // newer : 변경된 파일들만 빌드하기
-    // concurrent : 다중 태스크를 병렬로 실행하기
+    // grunt-newer : 변경된 파일들만 빌드하기
+    // grunt-concurrent : 다중 태스크를 병렬로 실행하기
     // time-grunt : 얼마나 시간이 소요되나 확인
     // load-grunt-tasks : 자동으로 grunt 태스크를 로드, grunt.loadNpmTasks 를 생략할 수 있음
 

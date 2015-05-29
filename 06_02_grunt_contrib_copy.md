@@ -1,4 +1,6 @@
-# [grunt-contrib-copy](https://www.npmjs.com/package/grunt-contrib-copy)
+# grunt-contrib-copy
+
+[grunt-contrib-copy 원문](https://github.com/gruntjs/grunt-contrib-copy)
 
 Copy files and folders
 

@@ -1,4 +1,6 @@
-# [grunt-htmlhint](https://www.npmjs.com/package/grunt-htmlhint)
+# grunt-htmlhint
+
+[grunt-htmlhint 원문](https://github.com/yaniswang/grunt-htmlhint)
 
 `html` 을 `htmlhint` 로 검증합니다.
 

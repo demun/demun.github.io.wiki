@@ -1,4 +1,6 @@
-# [grunt-csscomb](https://www.npmjs.com/package/grunt-csscomb)
+# grunt-csscomb
+
+[grunt-csscomb 원문](https://github.com/csscomb/grunt-csscomb)
 
 `css` 속성을 특정 순서로 정렬하는 플러그인
 

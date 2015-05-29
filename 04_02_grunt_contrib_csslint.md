@@ -1,9 +1,10 @@
-# [grunt-contrib-csslint](https://www.npmjs.com/package/grunt-contrib-csslint)
+# grunt-contrib-csslint
 
-> csslint 에 대한 규칙입니다. 페이지 이동없이 한페이지에서 모두 보기위해 작성되었습니다.  
+[grunt-contrib-csslint 원문](https://github.com/gruntjs/grunt-contrib-csslint)
+
+> 이 문서는 `grunt-contrib-csslint` 문서와 규칙에 대한 부분을 모두 실었습니다. 페이지 이동없이 한페이지에서 모두 보기위해 작성되었습니다.  
 > [grunt-contrib-csslint](https://www.npmjs.com/package/grunt-contrib-csslint) , [CSSLint Rules](https://github.com/CSSLint/csslint/wiki/Rules), [CSSLint Rules 번역](https://github.com/hyunchulkwak/csslint/wiki/규칙) 을 참고하였습니다.
 
-> 전문번역이 아니라 원문과 약간 다른수 있으며, 이해하는데 중점을 두시기 바랍니다.
 
 ***
 

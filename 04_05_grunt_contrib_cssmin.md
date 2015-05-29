@@ -1,4 +1,6 @@
-# [grunt-contrib-cssmin](https://www.npmjs.com/package/grunt-contrib-cssmin)
+# grunt-contrib-cssmin
+
+[grunt-contrib-cssmin 원문](https://github.com/gruntjs/grunt-contrib-cssmin)
 
 `CSS` 를 압축합니다.
 

@@ -1,5 +1,6 @@
-# [grunt-contrib-less](https://www.npmjs.com/package/grunt-contrib-less)
+# grunt-contrib-less
 
+[grunt-contrib-less 원문](https://github.com/gruntjs/grunt-contrib-less)
 
 `LESS` 파일을 `CSS` 파일로 컴파일 합니다.
 

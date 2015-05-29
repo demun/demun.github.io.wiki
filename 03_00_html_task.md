@@ -11,34 +11,17 @@
 +---docs
 |   +---html
 |   |   +---category1
-|   |   |       category1-1.html
-|   |   |       category1-2.html
-|   |   |       category1-3.html
-|   |   |       
-|   |   +---category2
-|   |   |       category2-1.html
-|   |   |       category2-2.html
-|   |   |       category2-3.html
-|   |   |       
-|   |   +---category3
-|   |   |       category3-1.html
-|   |   |       category3-2.html
-|   |   |       category3-3.html
-|   |   |       
-|   |   +---category4
-|   |   |       category4-1.html
-|   |   |       category4-2.html
-|   |   |       category4-3.html
-|   |   |       
-|   |   \---test
-|   |           index.html
-|   |           
+|   |   |       page-01.html
+|   |   |       page-02.html
+|   |   |
+|   |   \---category2
+|   |           page-01.html
+|   |           page-02.html
+|   |
 |   \---include
-|       |   footer.html
 |       |   head.html
-|       |   header.html
 |       |   js.html
-|       |   
+|       |
 |       \---other
 |               lorem.html
 |               lorem2.html
@@ -50,9 +33,6 @@
 ## htmlhint
 
 
-- htmlhint : [https://www.npmjs.com/package/grunt-htmlhint](https://www.npmjs.com/package/grunt-htmlhint)
-- htmlhint 한글번역 : []()
-
 `htmlhint` 는 작성한 `html` 코드가 오류가 있는지, 최적화는 되었는지 등등을 판단해서 코드를 관리하게 해줍니다.
 
 유지보수를 위해 `gruntConfig` 폴더를 만들고 그 안에 `grunt` 와 관련된 설정파일을 넣습니다.
@@ -61,17 +41,16 @@
 
 
 
-htmlhint 예제
+`Gruntfile.js` 에서 사용하는 예제는 아래와 같습니다.
 
-```
+```javascript
 htmlhint: {
     options: {
         htmlhintrc: 'gruntConfig/.htmlhintrc'
     },
     dist: [
-        '<%= config.app %>/docs/html/**/*.html',
-        '<%= config.app %>/docs/inclode/**/*.html',
-        '!<%= config.app %>/docs/html/test/sbi.html'
+        'app/docs/html/**/*.html',
+        'app/docs/inclode/**/*.html'
     ]
 },
 ```
@@ -79,9 +58,14 @@ htmlhint: {
 
 * 설명
 
+`app/docs/html` 폴더의 모든 html 파일과 `app/docs/inclode` 폴더의 모든 html 파일을 옵션 설정 파일인 `.htmlhintrc` 이용해서 검사합니다.
 
 
 
+* 관련 문서를 참고세요.
+
+[03_02_grunt_htmllint](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmllint)
+[03_02_grunt_htmllint_option](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmllint_option)
 
 
 
@@ -98,16 +82,9 @@ htmlhint: {
 만약 `html` 에서 변수를 사용하여 문자 등을 변경하고 싶으면, [grunt-include-replace](https://www.npmjs.com/package/grunt-include-replace) , [grunt-contrib-handlebars](https://www.npmjs.com/package/grunt-contrib-handlebars) , [grunt-mustache-html](https://www.npmjs.com/package/grunt-mustache-html) 등을 사용하세요. 
 
 
-`includes` 의 사용법, 예제, 옵션은 다음 주소를 참고하세요.
+`Gruntfile.js` 에서 사용하는 예제는 아래와 같습니다.
 
-
-
-
-
-
-### includes 예제
-
-```
+```javascript
 includes: {
     dist: {
         cwd: 'app/docs/html/',
@@ -115,6 +92,7 @@ includes: {
         dest: 'dist',
         options: {
             flatten: true,
+            // debug: true,
             includePath: 'app/docs/include/'
         }
     }
@@ -136,9 +114,7 @@ include "../include/head.html"
 
 
 
+* 관련 문서를 참고세요.
 
-
-
-
-
+[03_01_grunt_includes](https://github.com/demun/demun.github.com/wiki/03_01_grunt_includes)
 

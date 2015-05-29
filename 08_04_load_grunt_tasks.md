@@ -1,6 +1,6 @@
 # load-grunt-tasks
 
-[load-grunt-tasks](https://www.npmjs.com/package/load-grunt-tasks)
+[load-grunt-tasks 원문](https://github.com/sindresorhus/load-grunt-tasks)
 
 글로빙 패턴(globbing patterns) 을 사용하여 여러개의 그런트 작업을 로드합니다.
 
