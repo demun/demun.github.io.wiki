@@ -2,7 +2,6 @@
 
 [grunt-includes 원문](https://github.com/vanetix/grunt-includes)
 
-> 전문번역이 아니라 원문과 다소 다를수 있으며, 이해하는데 중점을 두시기 바랍니다.
 
 ***
 

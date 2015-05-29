@@ -1,4 +1,6 @@
-# [htmlhint Rules](https://github.com/yaniswang/HTMLHint/wiki/Rules)
+# htmlhint Rules
+
+[htmlhint Rules](https://github.com/yaniswang/HTMLHint/wiki/Rules)
 
 
 
