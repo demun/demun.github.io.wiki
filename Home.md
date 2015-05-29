@@ -1,5 +1,5 @@
 # demun 의 대문페이지
 
-- [[1.Grunt 가이드]](Grunt 가이드)
+- [[10_0_grunt_guide]](10_0_grunt_guide)
 
 
