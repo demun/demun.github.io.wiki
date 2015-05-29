@@ -52,28 +52,20 @@ v0.3.x 버젼을 사용하는 경우 `Grunt`를 [업그레이드](http://gruntjs
 
 #### paths
 
-Type: String Array Function
-
-Default: 입력 파일의 디렉토리
+Type: String Array Function , Default: 입력 파일의 디렉토리
 
 구문 분석 할 때 @import 지시어에 따른 디렉토리를 지정합니다. 기본값은 아마 당신이 원하는 소스의 디렉토리일겁니다.
-
-Specifies directories to scan for @import directives when parsing. Default value is the directory of the source, which is probably what you want.
-
 
 
 이 기능을 지정하면 소스 파일 경로는 첫 번째 인수가 될 것입니다. 당신은 문자열이나 배열 경로 중 하나를 사용하고 반환 할 수 있습니다.
 
-If you specify a function the source filepath will be the first argument. You can return either a string or an array of paths to be used.
 
 
 
 
 ### rootpath
 
-Type: String
-
-Default: ""
+Type: String , Default: ""
 
 모든 URL 앞부분에 경로를 추가 한다.
 
@@ -82,9 +74,7 @@ Default: ""
 
 ### compress
 
-Type: Boolean
-
-Default: false
+Type: Boolean , Default: false
 
 일부 공백을 제거하여 출력을 압축합니다.
 
@@ -93,9 +83,7 @@ Default: false
 
 ### plugins
 
-Type: Array
-
-Default: null
+Type: Array , Default: null
 
 플러그인을 허용합니다.
 
@@ -105,9 +93,7 @@ Default: null
 
 ### ieCompat
 
-Type: Boolean
-
-Default: true
+Type: Boolean , Default: true
 
 CSS의 출력은 인터넷 익스플로러 8과 호환되도록 적용합니다.
 
@@ -115,7 +101,6 @@ CSS의 출력은 인터넷 익스플로러 8과 호환되도록 적용합니다.
 
 Internet Explorer 8을 제한 data-URI 을 32KB까지 제한가ㅣ 때문에, ieCompat 옵션이 초과되는 것을 막기때문이다.
 
-For example, the data-uri function encodes a file in base64 encoding and embeds it into the generated CSS files as a data-URI. Because Internet Explorer 8 limits data-uris to 32KB, the ieCompat option prevents less from exceeding this.
 
 
 
@@ -123,25 +108,13 @@ For example, the data-uri function encodes a file in base64 encoding and embeds 
 
 ### optimization
 
-Type: Integer
-
-Default: null
+Type: Integer , Default: null
 
 파서를 최적화 레벨로 설정합니다.
 
-Set the parser's optimization level. 
-
-
 숫자가 낮을수록, 더 적은 노드는 트리에서 생성됩니다.
 
-The lower the number, the less nodes it will create in the tree. 
-
-
-
 당신이 트리에서 개별 노드에 액세스하려는 경우 디버깅 문제, 또는 수 있습니다.
-
-This could matter for debugging, or if you want to access the individual nodes in the tree.
-
 
 
 
@@ -151,9 +124,7 @@ This could matter for debugging, or if you want to access the individual nodes i
 
 ### strictImports
 
-Type: Boolean
-
-Default: false
+Type: Boolean , Default: false
 
 imports 를 강제 평가합니다.
 
@@ -165,14 +136,9 @@ Force evaluation of imports.
 
 ### strictMath
 
-Type: Boolean
-
-Default: false
+Type: Boolean , Default: false
 
 활성화하면, 연산은 괄호 안에 할 필요가있다.
-
-When enabled, math is required to be in parenthesis.
-
 
 
 
@@ -180,13 +146,9 @@ When enabled, math is required to be in parenthesis.
 
 ### strictUnits
 
-Type: Boolean
-
-Default: false
+Type: Boolean , Default: false
 
 활성화하면, 덜 사용되는 단위의 유효성을 검사합니다.
-
-When enabled, less will validate the units used (e.g. 4px/2px = 2, not 2px and 4em/2px throws an error).
 
 
 
@@ -196,11 +158,8 @@ When enabled, less will validate the units used (e.g. 4px/2px = 2, not 2px and 4
 
 ### syncImport
 
-Type: Boolean
+Type: Boolean , Default: false
 
-Default: false
-
-Read @import'ed files synchronously from disk.
 
 @import 된 파일을 동기적으로 디스크에서 읽는다.
 
@@ -210,17 +169,12 @@ Read @import'ed files synchronously from disk.
 
 ### dumpLineNumbers
 
-Type: String
-
-Default: false
+Type: String , Default: false
 
 -sass-debug-info 사용해서 구성합니다.
 
 comments, mediaquery, all 값을 받습니다.
 
-Configures -sass-debug-info support.
-
-Accepts following values: comments, mediaquery, all.
 
 
 
@@ -229,13 +183,10 @@ Accepts following values: comments, mediaquery, all.
 
 ### relativeUrls
 
-Type: Boolean
-
-Default: false
+Type: Boolean , Default: false
 
 상대적인 url 로 재작성합니다. 실패시 url 은 수정되지 않습니다.
 
-Rewrite URLs to be relative. false: do not modify URLs.
 
 
 
@@ -243,9 +194,7 @@ Rewrite URLs to be relative. false: do not modify URLs.
 
 ### customFunctions
 
-Type: Object
-
-Default: none
+Type: Object , Default: none
 
 LESS 는 스타일시트내에서 사용할 수 있도록 사용자 정의 함수를 정의합니다.
 
@@ -258,23 +207,12 @@ LESS 는 스타일시트내에서 사용할 수 있도록 사용자 정의 함�
 사용 가능한 유형에 대한 자세한 내용은 less 설명서를 참조하십시오.
 
 
-Define custom functions to be available within your LESS stylesheets. 
-
-The function's name must be lowercase. In the definition, the first argument is the less object, and subsequent arguments are from the less function call. 
-
-Values passed to the function are types defined within less, the return value may be either one of them or primitive. 
-
-See the LESS documentation for more information on the available types.
-
-
 
 
 
 ### sourceMap
 
-Type: Boolean
-
-Default: false
+Type: Boolean , Default: false
 
 소스맵를 사용합니다.
 
@@ -286,11 +224,8 @@ Default: false
 
 ### sourceMapFilename
 
-Type: String
+Type: String , Default: none
 
-Default: none
-
-Write the source map to a separate file with the given filename.
 
 주어진 파일 이름으로 별도의 파일에 소스맵를 작성합니다.
 
@@ -301,11 +236,8 @@ Write the source map to a separate file with the given filename.
 
 ### sourceMapURL
 
-Type: String
+Type: String , Default: none
 
-Default: none
-
-Override the default URL that points to the source map from the compiled CSS file.
 
 컴파일 된 CSS 파일에서 소스맵을 가리키는 기본 URL을 재정의합니다
 
@@ -316,11 +248,8 @@ Override the default URL that points to the source map from the compiled CSS fil
 
 ### sourceMapBasepath
 
-Type: String
+Type: String , Default: none
 
-Default: none
-
-Sets the base path for the less file paths in the source map.
 
 소스맵 less 파일 경로에 대한 기본 경로를 설정한다.
 
@@ -332,11 +261,8 @@ Sets the base path for the less file paths in the source map.
 
 ### sourceMapRootpath
 
-Type: String
+Type: String , Default: none
 
-Default: none
-
-Adds this path onto the less file paths in the source map.
 
 소스맵에 less 파일 경로에 이 경로를 추가합니다.
 
@@ -347,11 +273,8 @@ Adds this path onto the less file paths in the source map.
 
 ### outputSourceFiles
 
-Type: Boolean
+Type: Boolean , Default: false
 
-Default: false
-
-Puts the less files into the map instead of referencing them.
 
 이것을 참조하는 대신 맵에 less 파일을 저장합니다.
 
@@ -361,11 +284,8 @@ Puts the less files into the map instead of referencing them.
 
 ### modifyVars
 
-Type: Object
+Type: Object , Default: none
 
-Default: none
-
-Overrides global variables. Equivalent to --modify-vars='VAR=VALUE' option in less.
 
 전역 변수를 대체합니다. less 옵션에서 --modify-vars='VAR=VALUE' 는 동등을 의미합니다.
 
@@ -374,9 +294,7 @@ Overrides global variables. Equivalent to --modify-vars='VAR=VALUE' option in le
 
 ### banner
 
-Type: String
-
-Default: none
+Type: String , Default: none
 
 
 ***
@@ -384,7 +302,7 @@ Default: none
 
 ## 사용예
 
-```
+```javascript
 less: {
 	development: {
 		options: {
