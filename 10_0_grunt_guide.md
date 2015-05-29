@@ -9,11 +9,42 @@
 ---
 
 
-## 차례
+## 1. 차례
+
+[10_0_grunt guide]()
+[11_0_grunt 소개]()
+[12_0_html task]()
+[12_1_includes]()
+[12_2_htmllint]()
+[12_2_1_htmllint_option]()
+[13_0_css_task]()
+[13_1_less_task]()
+[13_2_csslint_task]()
+[13_3_autoprefixer]()
+[13_4_csscomb]()
+[13_5_cssmin]()
+[14_0_javascript_task]()
+[14_1_jshint]()
+[14_2_concat]()
+[14_3_uglify]()
+[15_0_others_task]()
+[15_1_clean]()
+[15_2_copy]()
+[15_3_imagemin]()
+[16_0_watch_task]()
+[16_1_watch]()
+[16_2_connect]()
+[17_0_최적화]()
+[17_1_newer]()
+[17_2_concurrent]()
+[17_3_time_grunt]()
+[17_4_load_grunt_tasks]()
+[18_0_task_실행]()
 
 
 
-- 2.Grunt 소개
+
+## 2.Grunt 소개
 
 `grunt` 에 대한 소개와 장단점, 설치방법 그리고 전체 로직을 소개합니다.
 

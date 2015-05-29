@@ -50,7 +50,10 @@
 ## htmlhint
 
 
-`htmlhint` 는 오류구문을 검사하는 플러그인 입니다.
+- htmlhint : [https://www.npmjs.com/package/grunt-htmlhint](https://www.npmjs.com/package/grunt-htmlhint)
+- htmlhint 한글번역 : []()
+
+`htmlhint` 는 작성한 `html` 코드가 오류가 있는지, 최적화는 되었는지 등등을 판단해서 코드를 관리하게 해줍니다.
 
 유지보수를 위해 `gruntConfig` 폴더를 만들고 그 안에 `grunt` 와 관련된 설정파일을 넣습니다.
 
