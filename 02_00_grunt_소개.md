@@ -85,7 +85,7 @@ task를 설정하거나 정의하고 Grunt 플러그인을 불러오는데 사�
 
 폴더를 생성한후 폴더안에서 커맨드창을 실행한후 `npm init` 명령어를 칩니다.
 
-여기 예제에서는 폴더이름을 `GruntTest-1` 이라고 생성하고 `npm init` 을 칩니다.
+여기 예제에서는 폴더이름을 `grunt-template` 이라고 생성하고 폴더 안으로 들어가서 `npm init` 을 칩니다.
 
 ```shell
 npm init
@@ -96,8 +96,6 @@ npm init
 
 빈 자바스크립트 파일인 `Gruntfile.js` 도 생성해줍니다.
 
-
-> github 사이트의 `GruntTest-1` 의 경우 예제를 위해서 저장소를 만들고 `clone` 을 해서 `package.json` 파일에 `bugs` , `homepage` 등이 자동으로 생성이 됐다.
 
 
 
