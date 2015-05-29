@@ -27,6 +27,7 @@
 |               lorem2.html
 ```
 
+예제에 사용된 프로젝트 저장소는 [grunt-template](https://github.com/demun/grunt-template) 입니다.
 
 
 

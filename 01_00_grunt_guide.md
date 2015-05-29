@@ -4,6 +4,8 @@
 
 총 9개의 문서로 작성되었으며, 각각의 작업마다 옵션 문서를 포함하면 29개 정도의 문서가 되며, 문서는 더 추가될수 있습니다.
 
+예제에 사용된 프로젝트 저장소는 [grunt-template](https://github.com/demun/grunt-template) 입니다.
+
 
 작성자 : [demun](http://demun.tistory.com/)
 
