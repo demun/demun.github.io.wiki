@@ -1,6 +1,6 @@
 # 4.css task
 
-css 작업인 less , csslint , autoprefixer , csscomb , cssmin 사용예제 및 방법입니다.
+css 작업인 less , csslint , autoprefixer , csscomb , cssmin 사용방법 및 예제입니다.
 
 `css` 를 만드는 작업입니다.
 

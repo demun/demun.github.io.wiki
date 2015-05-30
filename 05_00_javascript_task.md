@@ -1,6 +1,6 @@
 # 5.javascript task
 
-javascript 작업인 jshint , concat , uglify 모듈의 사용예제 및 방법입니다.
+javascript 작업인 jshint , concat , uglify 모듈의 사용방법 및 예제입니다.
 
 
 

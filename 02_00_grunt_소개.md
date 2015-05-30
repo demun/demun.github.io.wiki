@@ -39,14 +39,14 @@ grunt 는 프로젝트 자동화를 위한 `task(작업)` 단위로 실행되는
 > Yeoman > Grunt > Bower
 
 
-`Gulp` 는 `Grunt` 보다 더 빠르다고 나오지만 현재까지 관련 모듈이 `Grunt` 가 훨씬 많고 기본이 되기 때문에 먼저 익혀두길 추천합니다.
+`Gulp` 는 `Grunt` 보다 더 빠르다고 소개하고 있지만 현재까지 출시된 관련 모듈이 `Grunt` 가 훨씬 많고 기본이 되기 때문에 먼저 익혀두길 추천합니다.
 
 
 
 
 ## 설치
 
-`Grunt`와 `Grunt 플러그인`의 설치와 관리는 `npm` 을 통해서 합니다. 
+`Grunt`와 `Grunt` 플러그인 설치와 관리는 `npm` 을 통해서 합니다. 
 `npm`은 `Node.js`의 패키지 메니징 도구입니다.
 
 `Node.js` 를 먼저 설치해야 합니다.
@@ -83,9 +83,16 @@ task를 설정하거나 정의하고 Grunt 플러그인을 불러오는데 사�
 
 #### package.json, Gruntfile.js 생성
 
-폴더를 생성한후 폴더안에서 커맨드창을 실행한후 `npm init` 명령어를 칩니다.
+`package.json` 을 생성하는 방법은 두가지가 있습니다.
 
-여기 예제에서는 폴더이름을 `grunt-template` 이라고 생성하고 폴더 안으로 들어가서 `npm init` 을 칩니다.
+- 1.그냥 새로만들기로 해서 `package.json` 파일을 만들고 옵션을 적는다.
+- 2.`npm init` 명령어를 입력해서 만든다.
+
+여기서는 2번 방법대로 만들어 보겠습니다.
+
+프로젝트 이름으로 폴더를 생성한후, 폴더안에서 커맨드창을 실행한후, `npm init` 명령어를 칩니다.
+
+여기 예제에서는 프로젝트 폴더이름을 `grunt-template` 이라고 하고 폴더 안으로 들어가서 `npm init` 을 칩니다.
 
 ```shell
 npm init
@@ -101,7 +108,7 @@ npm init
 
 #### Gruntfile.js
 
-`Gruntfile.js`나 `Gruntfile.coffee`파일은 `package.json`와 함께 프로젝트 루트 폴더에 있어야 하는 자바스크립트 혹은, 커피스크립트 파일입니다.
+`Gruntfile.js`나 `Gruntfile.coffee`파일은 `package.json`과 함께 프로젝트 루트 폴더에 있어야 하는 자바스크립트 혹은, 커피스크립트 파일입니다.
 
 
 Gruntfile의 내부 구성요소입니다.
@@ -109,7 +116,7 @@ Gruntfile의 내부 구성요소입니다.
 - "wrapper" 함수.
 - 프로젝트와 task의 환경설정.
 - grunt plugin과 task 로딩.
-- 사용자 정의 task
+- 사용자 정의 task 설정
 
 
 
@@ -119,16 +126,16 @@ Gruntfile의 내부 구성요소입니다.
 ```shell
 module.exports = function(grunt) {
 
-  // 프로젝트 환경설정.
+  // 가) 프로젝트 환경설정.
   grunt.initConfig({
     pkg: grunt.file.readJSON('package.json'),
-    // 가) 플러그인 설정
+    // 플러그인 설정
 
   });
 
   // 나) 플러그인 로드.
 
-  // 다) task(s) 실행.
+  // 다) task 실행.
 
 };
 ```
@@ -140,10 +147,10 @@ Grunt 가이드에서 만드는 전체 로직은 아래와 같습니다.
 ```shell
 module.exports = function(grunt) {
 
-  // 프로젝트 환경설정.
+  // 가) 프로젝트 환경설정.
   grunt.initConfig({
     pkg: grunt.file.readJSON('package.json'),
-  // 가) 플러그인 설정
+    // 플러그인 설정
     
     // 1. html task
     // grunt-htmlhint: html 구문검사
@@ -183,7 +190,7 @@ module.exports = function(grunt) {
 
   });
 
-  // 나) task(s) 실행.
+  // 나) task 실행.
   // 1. html task
   // 2. css task
   // 3. javascript task

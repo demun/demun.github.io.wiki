@@ -1,6 +1,6 @@
 # 3.html task
 
-`html` 작업인 `includes` , `htmllint` 모듈의 사용예제 및 방법
+`html` 작업인 `includes` , `htmllint` 모듈의 사용방법 및 예제입니다.
 
 `html task` 에서는 `includes` , `htmllint` 등의 플러그인을 통해서 `html` 을 만듭니다.
 
