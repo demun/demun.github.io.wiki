@@ -3,61 +3,115 @@
 [grunt-contrib-clean 원문](https://github.com/gruntjs/grunt-contrib-clean)
 
 
-Clean files and folders.
+폴더 및 파일을 삭제합니다.
 
 
 ***
 
-Getting Started
-This plugin requires Grunt ~0.4.0
 
-If you haven't used Grunt before, be sure to check out the Getting Started guide, as it explains how to create a Gruntfile as well as install and use Grunt plugins. Once you're familiar with that process, you may install this plugin with this command:
 
+## 시작
+
+이 플러그인은 `Grunt` ~0.4.0 버젼이상이 필요.
+
+
+[Grunt](http://gruntjs.com/) 를 시작하기 전에 [Grunt 시작하기](http://gruntjs.com/getting-started)를 확인해야 합니다. 
+이 문서는 [Gruntfile](http://gruntjs.com/sample-gruntfile) 뿐만 아니라 설치하고 `Grunt` 플러그인을 사용합니다.
+
+이 과정에 익숙하다면, 당신은 다음 명령으로 이 플러그인을 설치할 수 있습니다:
+
+```
 npm install grunt-contrib-clean --save-dev
-Once the plugin has been installed, it may be enabled inside your Gruntfile with this line of JavaScript:
+```
 
+플러그인이 설치되면, Gruntfile 내에서 자바스크립트의 코드로 아래의 명령을 사용할 수 있습니다 :
+
+```
 grunt.loadNpmTasks('grunt-contrib-clean');
-This plugin was designed to work with Grunt 0.4.x. If you're still using grunt v0.3.x it's strongly recommended that you upgrade, but in case you can't please use v0.3.2.
+```
 
-Clean task
-Run this task with the grunt clean command.
+이 플러그인은 그런트의 0.4.x.와 함께 작동하도록 설계되었습니다.
 
-Task targets, files and options may be specified according to the grunt Configuring tasks guide.
+v0.3.x 버젼을 사용하는 경우 `Grunt`를 [업그레이드](http://gruntjs.com/upgrading-from-0.3-to-0.4) 하는것이 좋습니다.
+안그렇다면, [v0.3.2](https://github.com/gruntjs/grunt-contrib-less/tree/grunt-0.3-stable) 를 참고하세요.
 
-Due to the destructive nature of this task, always be cautious of the paths you clean.
+***
 
-Options
-force
-Type: Boolean
-Default: false
+
+
+## Clean 작업
+
+
+`grunt clean` 명령으로 이 작업을 실행합니다.
+
+
+작업대상 파일 및 옵션은 [Grunt 작업 구성가이드](http://gruntjs.com/configuring-tasks)에 따라 지정될 수 있습니다.
+
+작업의 파괴적인 특성때문에 항상 clean 경로에 주의하십시요.
+
+
+
+
+## Options
+
+#### force
+
+Type: Boolean , Default: false
 
 This overrides this task from blocking deletion of folders outside current working dir (CWD). Use with caution.
+이 작업은 우선합니다.
+이것은 현재 작업 디렉토리 외부 폴더의 삭제를 차단에서이 작업을 우선합니다.
+주의해서 사용하세요.
 
-no-write
-Type: Boolean
-Default: false
 
-Will log messages of what would happen if the task was ran but doesn't actually delete the files.
+#### no-write
 
-Usage Examples
-There are three formats you can use to run this task.
+Type: Boolean , Default: false
 
-Short
+작업이 실행되었지만 실제로 파일을 삭제하지 못한 경우 무슨일이 일어났는지 메시지를 기록합니다.
+
+
+
+## Usage Examples
+
+이 작업을 실행하는 데 사용할 수있는 세 가지 형식이있다.
+
+
+
+
+### Short
+
 clean: ["path/to/dir/one", "path/to/dir/two"]
-Medium (specific targets with global options)
+Medium (글로벌 옵션으로 특정 대상)
+
+```javascript
 clean: {
   build: ["path/to/dir/one", "path/to/dir/two"],
   release: ["path/to/another/dir/one", "path/to/another/dir/two"]
 },
-Long (specific targets with per target options)
+```
+
+Long (대상 옵션 마다 특정 목표)
+
+
+```javascript
 clean: {
   build: {
     src: ["path/to/dir/one", "path/to/dir/two"]
   }
 }
-Skipping Files
-// Deletes all .js files, but skips min.js files 
+```
+
+### Skipping Files
+
+
+```javascript
+// 모든 .js 파일을 삭제하지만, min.js 파일을 건너뜁니다 
 clean: {
   js: ["path/to/dir/*.js", "!path/to/dir/*.min.js"]
 }
-"Compact" and "Files Array" formats support a few additional properties which help you deal with hidden files, process dynamic mappings and so on.
+```
+
+
+"Compact" 와 "파일 배열" 형식은 숨겨진 파일, 프로세스 동적 매핑등을 다루는데 몇 가지 추가 속성을 지원합니다.
+

@@ -39,8 +39,6 @@ Run this task with the grunt jshint command.
 
 작업대상 파일 및 옵션은 [Grunt 작업 구성가이드](http://gruntjs.com/configuring-tasks)에 따라 지정될 수 있습니다.
 
-Task targets, files and options may be specified according to the grunt Configuring tasks guide.
-
 
 
 `JSHint` 의 오류에 대한 자세한 설명은 [jslinterrors.com](jslinterrors.com) 을 방문하십시요.
