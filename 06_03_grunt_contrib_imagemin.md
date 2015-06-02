@@ -52,12 +52,11 @@ jpegtran — JPEG 압축 이미지
 optipng — PNG 압축 이미지
 svgo — SVG 압축 이미지
 
-이미지 축소에 상당히 느려질 수 있습니다만 변경된 파일에만 프로세스가 가동되는 `grunt-newer`를 사용하는 것이 좋습니다.
+이미지 축소에 상당히 느려질 수 있습니다만 변경된 파일에만 프로세스가 가동되는 [grunt-newer](https://github.com/tschaub/grunt-newer)를 사용하는 것이 좋습니다.
 
 
 ## Options
 
-Options will only apply to the relevant files, so you don't need separate targets for png/jpg.
 
 옵션은 관련 파일에 적용됩니다, 그래서 당신은 `png/jpg`에 대한 별도의 대상이 필요 없습니다.
 
@@ -71,7 +70,7 @@ Default: `3`
 
 `0` 과 `7` 사이에 최적화 레벨 선택
 
-> 최적화 레벨 `0` 은 최소한의 노력을 필용로 최적화 작업 설정을 가능하게 한다. 비트 깊이 또는 색상 유형 및 기존 IDAT 데이터 스트림없이 재압축과 같은 이미지 속성에 대한 변경 사항이 없습니다. 최적화 레벨 1은 단일 IDAT 압축 시험을 할 수 있습니다. 선택 재판은 무엇입니다. OptiPNG는 아마도 가장 효과적 생각한다. 최적화 수준이 높은 여러 IDAT 압축 시험을 활성화; 자세한 실험, 높은 수준. 
+> 최적화 레벨 `0` 은 최소한의 노력을 필용로 최적화 작업 설정을 가능하게 한다. 비트 깊이 또는 색상 유형 및 기존 IDAT 데이터 스트림없이 재압축과 같은 이미지 속성에 대한 변경 사항이 없습니다. 최적화 레벨 1은 단일 IDAT 압축 시험을 할 수 있습니다.OptiPNG는 아마도 가장 효과적이라 생각한다. 최적화 수준이 높은 여러 IDAT 압축 시험을 활성화; 자세한 실험, 높은 수준. 
 
 The optimization level 0 enables a set of optimization operations that require minimal effort. There will be no changes to image attributes like bit depth or color type, and no recompression of existing IDAT datastreams. The optimization level 1 enables a single IDAT compression trial. The trial chosen is what. OptiPNG thinks it’s probably the most effective. The optimization levels 2 and higher enable multiple IDAT compression trials; the higher the level, the more trials.
 
@@ -124,13 +123,13 @@ Type: `Array`
 
 Default: `null`
 
-`imagemin` 플러그인 추가로 사용할 수 있습니다.
+`imagemin` [플러그인](https://npmjs.org/keyword/imageminplugin) 추가로 사용할 수 있습니다.
 
 
 
 ## Example config
 
-당신은 정적 또는 동적으로 파일을 매핑 할 수 있습니다.
+당신은 정적 또는 [동적](http://gruntjs.com/configuring-tasks#building-the-files-object-dynamically)으로 파일을 매핑 할 수 있습니다.
 
 ```shell
 var mozjpeg = require('imagemin-mozjpeg');
