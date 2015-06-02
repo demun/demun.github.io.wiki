@@ -6,7 +6,9 @@ connect web server를 시작 합니다.
 
 
 
-## 시작
+## Getting Started
+
+- 시작하기
 
 이 플러그인은 Grunt~0.4.0을 필요로 한다.
 
@@ -40,9 +42,14 @@ grunt connect command으로 작업을 시작하세요
 
 ## Options
 
+
+
+
 ### port
 
-Type: Integer , Default: 8000
+Type: `Integer`
+
+Default: `8000`
 
 웹 서버가 응답하는 포트. 작업([useAvailablePort](https://www.npmjs.com/package/grunt-contrib-connect#useavailableport)이 설정되어 있지 않으면)에 지정된 포트가 사용중인 경우 실패합니다.
 당신은 시스템에서 할당한 포트를 사용하는데 특정값 `0`이나 `?`를 사용할 수 있다.
@@ -52,17 +59,17 @@ Type: Integer , Default: 8000
 
 ### protocol
 
-Type: String , Default: 'http'
+Type: `String` , Default: `'http'`
 
-May be 'http' or 'https'.
+May be 'http' or `'https'`.
 
-> 프로토콜로 기본값이 `http ` 고 `https` 도 가능합니다.
+> 프로토콜로 기본값이 `'http'` 고 `'https'` 도 가능합니다.
 
 
 
 ### hostname
 
-Type: String , Default: '0.0.0.0'
+Type: `String` , Default: `'0.0.0.0'`
 
 
 웹서버에 접근 할수 있는 호스트 이름
@@ -78,13 +85,15 @@ Type: String , Default: '0.0.0.0'
 
 ### base
 
-Type: String or Array or Object , Default: '.'
+Type: `String` or `Array` or `Object` 
+
+Default: `'.'`
 
 | Type          | Result                | Example
 |---------------|-------------------------------------------------|------------------------------------------------------|
-| String        | 파일이 제공되는 베이스(또는 루트) 디렉토리. 프로젝트 Gruntfile의 기본 디렉토리로  설정됩니다.| public
-| Array         | 베이스 문자열 (또는 개체)의 배열은 여러 디렉토리 서비스를 제공합니다. 주어진 마지막 베이스[디렉토리] [] `browse-able`이 될 수 있습니다.| ['public','www-root']
-| Object        | 경로와 옵션키를 포함하는 지도. 옵션은 [connect.static](http://www.senchalabs.org/connect/static.html) 모듈에 전달됩니다.| { path: 'public', options: { maxAge: 1000*60*5 } }
+| String        | 파일이 제공되는 베이스(또는 루트) 디렉토리. 프로젝트 Gruntfile의 기본 디렉토리로  설정됩니다.| `'public'`
+| Array         | 베이스 문자열 (또는 개체)의 배열은 여러 디렉토리 서비스를 제공합니다. 주어진 마지막 베이스[디렉토리] [] `browse-able`이 될 수 있습니다.| `['public','www-root']`
+| Object        | 경로와 옵션키를 포함하는 지도. 옵션은 [connect.static](http://www.senchalabs.org/connect/static.html) 모듈에 전달됩니다.| `{ path: 'public', options: { maxAge: 1000*60*5 }` }
 
 
 > 정적 파일을 제공할 루트 경로
@@ -93,7 +102,7 @@ Type: String or Array or Object , Default: '.'
 
 ### directory
 
-Type: String , Default: null
+Type: `String` , Default: `null`
 
 
 `browse-able`로 원하는 디렉토리를 설정합니다. 기본 옵션 `browse-able` 디렉토리를 무시하는 데 사용됩니다..
@@ -103,7 +112,7 @@ Type: String , Default: null
 
 ### keepalive
 
-Type: Boolean . Default: false
+Type: `Boolean` . Default: `false`
 
 
 
@@ -117,7 +126,7 @@ Type: Boolean . Default: false
 
 ### debug
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 Set the debug option to true to enable logging instead of using the --debug flag.
 `--debug flag`를 사용하는 대신, 로그인이 가능하도록 `Debug option`을 `true`로 설정하라.
@@ -127,7 +136,7 @@ Set the debug option to true to enable logging instead of using the --debug flag
 
 ### livereload
 
-Type: Boolean or Number , Default: false
+Type: `Boolean` or `Number` , Default: `false`
 
 `connect-livereload`를 사용하는 당신의 페이지에 `connect-livereload` 스크립트 태그를 삽입한 포트넘버나 `true`를 설정해라.
 
@@ -137,7 +146,7 @@ Type: Boolean or Number , Default: false
 
 ### open
 
-Type: Boolean or String or Object , Default: false
+Type: `Boolean` or `String` or `Object` , Default: `false`
 
 당신의 기본 브라우저에서 제공되는 페이지를 엽니다.
 
@@ -160,7 +169,7 @@ Type: Boolean or String or Object , Default: false
 
 ### useAvailablePort
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 
 `true`의 경우 작업은 포트 옵션 설정 후 다음 사용 가능한 포트를 찾습니다.
@@ -169,7 +178,7 @@ Type: Boolean , Default: false
 
 ### onCreateServer
 
-Type: Function or Array , Default: null
+Type: `unction` or `Array` , Default: `null`
 
 서버 객체를 만든 후 함수는 서버 객체를 액세스하는 라이브러리를 통합 할 수 있도록 합니다.
 
@@ -249,7 +258,11 @@ grunt.initConfig({
 
 
 
-## 사용 예
+## Usage examples
+
+- 사용 예
+
+
 
 ### Basic Use
 
@@ -370,7 +383,9 @@ grunt.registerTask('connect', 'Start a custom static web server.', function() {
 ```
 
 
-### Support for HTTPS(HTTPS 지원)
+### Support for HTTPS
+
+- (HTTPS 지원)
 
 
 인증서 및 키 파일이 제공되며, `pre- configured` 사용을 위한 프로토콜이 `https`로 설정되었을 때 기본적으로 권한을 증명합니다.
@@ -407,7 +422,6 @@ openssl x509 -req -days 365 -in server.csr -signkey server.key -out server.crt
 ```
 
 
-For more details on the various options that can be set when configuring SSL, please see the Node documentation for TLS.
 `SSL`을 구성 할 때 설정할 수있는 다양한 옵션에 대한 자세한 내용은 [TLS](http://nodejs.org/api/tls.html#tls_tls_createserver_options_secureconnectionlistener)에 대한 노드 설명서를 참조하시기 바랍니다.
 
 Grunt configuration would become

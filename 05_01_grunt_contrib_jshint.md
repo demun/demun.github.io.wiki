@@ -7,7 +7,9 @@
 
 ***
 
-## 시작하기
+## Getting Started
+
+- 시작하기
 
 
 이 플러그인은 `grunt` ~0.4.0 버젼이 필요합니다.
@@ -30,20 +32,17 @@ grunt.loadNpmTasks('grunt-contrib-jshint');
 ***
 
 
-## Jshint 작업
+## Jshint task
 
 `grunt jshint` 명령으로 이 작업을 실행합니다.
 
-Run this task with the grunt jshint command.
 
 
 작업대상 파일 및 옵션은 [Grunt 작업 구성가이드](http://gruntjs.com/configuring-tasks)에 따라 지정될 수 있습니다.
 
 
-
 `JSHint` 의 오류에 대한 자세한 설명은 [jslinterrors.com](jslinterrors.com) 을 방문하십시요.
 
-For more explanations of the lint errors JSHint will throw at you please visit jslinterrors.com.
 
 *****
 
@@ -63,39 +62,33 @@ For more explanations of the lint errors JSHint will throw at you please visit j
 
 ### globals
 
-Type: Object
-Default: null
+Type: `Object`
+
+Default: `null`
 
 이름과 같은 키와 부울값을 할당 할 경우 그것이 전역 변수인지 확인합니다.
 
-A map of global variables, with keys as names and a boolean value to determine if they are assignable. 
-
 이것은 세번째 인수로 `JSHINT` 함수에 전달되지만, 표준 JSHint 옵션이 아닙니다.
-
-This is not a standard JSHint option, but is passed into the JSHINT function as its third argument. 
 
 자세한 내용은 [JSHint 설명서](http://jshint.com/docs/)를 참조하십시오.
 
-See the JSHint documentation for more information.
 
 
 
 ### jshintrc
 
-Type: String or true
-Default: null
+Type: `String` or `true`
+
+Default: `null`
 
 `true` 로 설정하면, `jshint` 로 전송되지 않고, 설정된 파일 기준으로 `.jshintrc` 파일을 검색합니다.
 
-If set to true, no config will be sent to jshint and jshint will search for .jshintrc files relative to the files being linted.
 
 파일 이름을 지정하면, 거거에 정의된 전역 옵션이 사용됩니다.
 
-If a filename is specified, options and globals defined therein will be used. 
 
 `jshintrc` 파일은 유효한 `json` 의 형태여야 합니다.
 
-The jshintrc file must be valid JSON and looks something like this:
 
 ```javascript
 {
@@ -111,74 +104,62 @@ The jshintrc file must be valid JSON and looks something like this:
 
 `jshintrc` 설정은 `Grunt` 옵션과 병합되지 않으니 주의하십시요.
 
-Be aware that jshintrc settings are not merged with your Grunt options.
 
 
 
 ### extensions
 
-Type: String
-Default: ''
+Type: `String`
+
+Default: `''`
 
 `non-dot-js` 확장의 목록을 검사합니다.
 
-A list of non-dot-js extensions to check.
 
 
 
 ### ignores
 
-Type: Array
-Default: null
+Type: `Array`
+
+Default: `null`
 
 파일과 디렉토리 목록을 무시합니다. 설정 및 병합하지 않는 경우는 `.jshintignore` 파일을 대체합니다.
 
-A list of files and dirs to ignore. This will override your .jshintignore file if set and does not merge.
 
 
 
 ### force
 
-Type: Boolean
-Default: false
+Type: `Boolean`
+
+Default: `false`
 
 `true` 로 설정하면 `jshint` 오류를 보고하지 않지만 작업은 실패합니다.
 
-Set force to true to report JSHint errors but not fail the task.
 
 
 
 
 ### reporter
 
-Type: String
-Default: null
+Type: `String`
+
+Default: `null`
 
 이 플러그인의 출력을 수정할 수 있습니다.
 
-Allows you to modify this plugins output. 
-
-
 기본적으로는 내장된 `Grunt reporter` 를 사용합니다.
 
-By default it will use a built-in Grunt reporter. 
-
-사용자 정의 리포터 또는 `jshint` 에 내장된 리포터 중 하나의 경로를 설정해야 합니다:  jslint or checkstyle.
-
-Set the path to your own custom reporter or to one of the built-in JSHint reporters: jslint or checkstyle.
+사용자 정의 리포터 또는 `jshint` 에 내장된 리포터 중 하나의 경로로 설정해야 합니다:  `jslint` 또는 `checkstyle`.
 
 참조 : [자신의 JSHint 리포터를 작성](http://jshint.com/docs/reporters/)
 
-See also: Writing your own JSHint reporter.
-
 
 또한 외부 리포터를 사용할 수 있습니다.
-
-You can also use an external reporter. 
-
 예를들어 [jshint-stylish](https://github.com/sindresorhus/jshint-stylish) :
 
-For example jshint-stylish:
+> 역자: 아래는 `jshint-stylish` 를 설치하고 사용하는 방법을 알려줍니다
 
 ```
 $ npm install --save-dev jshint-stylish
@@ -194,18 +175,23 @@ options: {
 
 ### reporterOutput
 
-Type: String
-Default: null
+Type: `String`
+
+Default: `null`
 
 리포터 결과를 파일로 지정합니다. reporterOutput가 지정되면 모든 출력은 지정된 파일 경로에 기록하는 대신 표준 출력에 인쇄됩니다.
 
-Specify a filepath to output the results of a reporter. If reporterOutput is specified then all output will be written to the given filepath instead of printed to stdout.
 
 
 
 
 
-## 사용 예
+## Usage examples
+
+- 사용 예
+
+
+
 
 ### Wildcards
 
@@ -220,10 +206,12 @@ grunt.initConfig({
 });
 ```
 
-### 선 검사 후 병합
+### Linting before and after concatenating
+
+- 선 검사 후 병합
 
 이 예에서, `grunt jshint` 의 실행은 "beforeconcat" 의 파일들을 "afterconcat" 로 설정합니다.
-이것은 `grunt-contrib-concat` 플러그인의 `concat` 작업으로 `dist/output.js` 가 만들어진 후에 검사되기 때문에 적합하지 않다.
+이것은 [grunt-contrib-concat](https://github.com/gruntjs/grunt-contrib-concat) 플러그인의 `concat` 작업으로 `dist/output.js` 가 만들어진 후에 검사되기 때문에 적합하지 않다.
 
 이경우, 먼저 "beforeconcat" 파일들을 실행하고, `concat` 실행하고, 그런후에 "afterconcat" 파일들을 실행해야 합니다. 그러면 `grunt` 는 `jshint:beforeconcat` 작업하고 `jshint:afterconcat` 후에 합니다.
 
@@ -247,13 +235,15 @@ grunt.initConfig({
 
 
 
-### `jshint` 옵션 및 전역 설정
+### Specifying JSHint options and globals
+
+- `jshint` 옵션 및 전역 설정
 
 이 예에서 사용자정의 `jshint` 옵션을 지정합니다.
 
 참고: `jshint:uses_defaults` 은 기본 옵션을 사용하고, `jshint:with_overrides` 는 해당 작업의 옵션으로 검사됩니다.
 
-> `uses_defaults` 는 전역옵션을 사용하고, `with_overrides` 는 하위에 있는 지역옵션을 사용한다는 이야기 입니다.
+> 역자: `uses_defaults` 는 전역옵션을 사용하고, `with_overrides` 는 하위에 있는 지역옵션을 사용한다는 이야기 입니다.
 
 ```javascript
 // 프로젝트 구성
@@ -284,7 +274,9 @@ grunt.initConfig({
 
 
 
-### 특정 경고를 무시
+### Ignoring specific warnings
+
+- 특정 경고를 무시
 
 특정 경고를 무시하려는 경우 :
 

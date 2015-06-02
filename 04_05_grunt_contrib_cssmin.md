@@ -7,7 +7,9 @@
 
 ***
 
-## 시작하기
+## Getting Started
+
+- 시작하기
 
 이 플러그인은 `Grunt` ~0.4.0 버젼이상이 필요.
 
@@ -32,7 +34,7 @@ grunt.loadNpmTasks('grunt-contrib-cssmin');
 
 ***
 
-## Cssmin 작업
+## Cssmin task
 
 이 작업은 `cssmin` 명령을 실행합니다.
 
@@ -43,7 +45,7 @@ grunt.loadNpmTasks('grunt-contrib-cssmin');
 
 ## Options
 
-`Options` 은 `clean-css` 에 전달되며 이 작업은 몇가지 추가 옵션을 정의합니다.
+`Options` 은 [clean-css](https://github.com/jakubpawlowicz/clean-css#how-to-use-clean-css-programmatically) 에 전달되며 이 작업은 몇가지 추가 옵션을 정의합니다.
 
 
 ***
@@ -51,11 +53,11 @@ grunt.loadNpmTasks('grunt-contrib-cssmin');
 
 ### report
 
-Type: string 
+Type: `string `
 
-Choices: 'min' , 'gzip' 
+Choices: `min` , `gzip` 
 
-Default: 'min'
+Default: `min`
 
 
 최소화된 결과물이나 최소와 gzip된 결과를 보고한다. 이것은 CSS가 얼마나 잘 clean-Performing 되어있는지 알 수 있도록 해준다. 그렇지만 gzip을 사용하는 것은 그 태스크를 완료하는데 5~10배 더 걸린다.
@@ -67,11 +69,11 @@ Default: 'min'
 
 ### sourceMap
 
-Type: boolean 
+Type: `boolean`
 
-Choices: true , false 
+Choices: `true` , `false` 
 
-Default: false
+Default: `false`
 
 소스지도를 사용합니다.
 
@@ -79,11 +81,13 @@ Default: false
 ***
 
 
-## 사용방법
+## Usage
+
+- 사용방법
 
 두개의 파일을 하나의 출력파일로 만듭니다.
 
-```
+```javascript
 cssmin: {
   options: {
     shorthandCompacting: false,
@@ -101,7 +105,7 @@ cssmin: {
 
 release 디렉토리의 모든 파일을 작게하고 `.min.css` 확장자를 추가합니다.
 
-```
+```javascript
 cssmin: {
   target: {
     files: [{

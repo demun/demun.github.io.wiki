@@ -7,7 +7,9 @@
 
 ***
 
-## 시작하기
+## Getting Started
+
+- 시작하기
 
 이 플러그인은 `grunt` ~0.4.1 버젼 이상이 필요합니다.
 
@@ -28,17 +30,19 @@ grunt.loadNpmTasks('grunt-htmlhint');
 
 
 
-## `htmlhint` 작업
+## The "htmlhint" task
 
 
-### 개요
+### Overview
+
+- 개요
 
 프로젝트의 `Gruntfile` 에서 `grunt.initConfig()` 에 전달된 데이터 객체에 `htmlhint` 색션을 추가할 수 있습니다.
 
 
 
 
-### 옵션
+### Options
 
 규칙은 다음 주소를 참고하세요. : [https://github.com/yaniswang/HTMLHint/wiki/Rules](https://github.com/yaniswang/HTMLHint/wiki/Rules)
 
@@ -50,7 +54,7 @@ grunt.loadNpmTasks('grunt-htmlhint');
 
 #### options.htmlhintrc
 
-Type: String , Default value: null
+Type: `String` , Default `value: null`
 
 파일 이름을 지정하면, 전역으로 지정된 옵션이 사용됩니다.
 
@@ -67,16 +71,20 @@ Type: String , Default value: null
 
 ### options.force
 
-Type: Boolean , Default value: false
+Type: `Boolean` , Default `value: false`
 
 `htmlhint` 에 `errors` 가 발생하면 작업하지 않습니다.(Report HTMLHint errors but dont fail the task)
 
 
 
-### 사용 예
+### Usage Examples
+
+- 사용 예
 
 
-### 직접적인 옵션의 사용예제
+### Direct options
+
+- 직접적인 옵션의 사용예제
 
 ```
 htmlhint: {
@@ -95,7 +103,9 @@ htmlhint: {
 }
 ```
 
-### 설정 파일을 포함한 예제
+### Config file
+
+- 설정 파일을 포함한 예제
 
 ```
 htmlhint: {
@@ -111,5 +121,7 @@ htmlhint: {
 }
 ```
 
+## Release History
 
+2013-4-6  v0.4.0  First release
 

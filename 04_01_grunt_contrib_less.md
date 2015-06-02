@@ -7,7 +7,9 @@
 
 ***
 
-## 시작
+## Getting Started
+
+- 시작하기
 
 이 플러그인은 `Grunt` ~0.4.5 버젼이상이 필요.
 
@@ -45,13 +47,20 @@ v0.3.x 버젼을 사용하는 경우 `Grunt`를 [업그레이드](http://gruntjs
 
 ***
 
-### 옵션
+### Options
+
+- 옵션
+
+
+
+
+
 
 ***
 
 #### paths
 
-Type: String Array Function , Default: 입력 파일의 디렉토리
+Type: `String` `Array` `Function` , Default: 입력 파일의 디렉토리
 
 구문 분석 할 때 @import 지시어에 따른 디렉토리를 지정합니다. 기본값은 아마 당신이 원하는 소스의 디렉토리일겁니다.
 
@@ -64,7 +73,7 @@ Type: String Array Function , Default: 입력 파일의 디렉토리
 
 ### rootpath
 
-Type: String , Default: ""
+Type: `String` , Default: `""`
 
 모든 URL 앞부분에 경로를 추가 한다.
 
@@ -73,7 +82,7 @@ Type: String , Default: ""
 
 ### compress
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 일부 공백을 제거하여 출력을 압축합니다.
 
@@ -82,7 +91,7 @@ Type: Boolean , Default: false
 
 ### plugins
 
-Type: Array , Default: null
+Type: `Array` , Default: `null`
 
 플러그인을 허용합니다.
 
@@ -92,13 +101,13 @@ Type: Array , Default: null
 
 ### ieCompat
 
-Type: Boolean , Default: true
+Type: `Boolean` , Default: `true`
 
 CSS의 출력은 인터넷 익스플로러 8과 호환되도록 적용합니다.
 
 예를들어, data-uri 함수는 Base64 파일로 인코딩 하고 data-URI 로 생성된 CSS 파일로 임베드 한다
 
-Internet Explorer 8을 제한 data-URI 을 32KB까지 제한가ㅣ 때문에, ieCompat 옵션이 초과되는 것을 막기때문이다.
+Internet Explorer 8을 제한 data-URI 을 32KB까지 제한 때문에, ieCompat 옵션이 초과되는 것을 막기때문이다.
 
 
 
@@ -107,7 +116,7 @@ Internet Explorer 8을 제한 data-URI 을 32KB까지 제한가ㅣ 때문에, ie
 
 ### optimization
 
-Type: Integer , Default: null
+Type: `Integer` , Default: `null`
 
 파서를 최적화 레벨로 설정합니다.
 
@@ -123,11 +132,9 @@ Type: Integer , Default: null
 
 ### strictImports
 
-Type: Boolean , Default: false
+Type: `Boolean` , `Default: `false`
 
 imports 를 강제 평가합니다.
-
-Force evaluation of imports.
 
 
 
@@ -135,7 +142,7 @@ Force evaluation of imports.
 
 ### strictMath
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 활성화하면, 연산은 괄호 안에 할 필요가있다.
 
@@ -145,7 +152,7 @@ Type: Boolean , Default: false
 
 ### strictUnits
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 활성화하면, 덜 사용되는 단위의 유효성을 검사합니다.
 
@@ -157,7 +164,7 @@ Type: Boolean , Default: false
 
 ### syncImport
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 
 @import 된 파일을 동기적으로 디스크에서 읽는다.
@@ -168,7 +175,7 @@ Type: Boolean , Default: false
 
 ### dumpLineNumbers
 
-Type: String , Default: false
+Type: `String` , Default: `false`
 
 -sass-debug-info 사용해서 구성합니다.
 
@@ -182,7 +189,7 @@ comments, mediaquery, all 값을 받습니다.
 
 ### relativeUrls
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 상대적인 url 로 재작성합니다. 실패시 url 은 수정되지 않습니다.
 
@@ -193,7 +200,7 @@ Type: Boolean , Default: false
 
 ### customFunctions
 
-Type: Object , Default: none
+Type: `Object` , Default: `none`
 
 LESS 는 스타일시트내에서 사용할 수 있도록 사용자 정의 함수를 정의합니다.
 
@@ -211,7 +218,7 @@ LESS 는 스타일시트내에서 사용할 수 있도록 사용자 정의 함�
 
 ### sourceMap
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 소스맵를 사용합니다.
 
@@ -223,7 +230,7 @@ Type: Boolean , Default: false
 
 ### sourceMapFilename
 
-Type: String , Default: none
+Type: `String` , Default: `none`
 
 
 주어진 파일 이름으로 별도의 파일에 소스맵를 작성합니다.
@@ -235,7 +242,7 @@ Type: String , Default: none
 
 ### sourceMapURL
 
-Type: String , Default: none
+Type: `String` , Default: `none`
 
 
 컴파일 된 CSS 파일에서 소스맵을 가리키는 기본 URL을 재정의합니다
@@ -247,7 +254,7 @@ Type: String , Default: none
 
 ### sourceMapBasepath
 
-Type: String , Default: none
+Type: `String` , Default: `none`
 
 
 소스맵 less 파일 경로에 대한 기본 경로를 설정한다.
@@ -260,7 +267,7 @@ Type: String , Default: none
 
 ### sourceMapRootpath
 
-Type: String , Default: none
+Type: `String` , Default: `none`
 
 
 소스맵에 less 파일 경로에 이 경로를 추가합니다.
@@ -272,7 +279,7 @@ Type: String , Default: none
 
 ### outputSourceFiles
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 
 이것을 참조하는 대신 맵에 less 파일을 저장합니다.
@@ -283,7 +290,7 @@ Type: Boolean , Default: false
 
 ### modifyVars
 
-Type: Object , Default: none
+Type: `Object` , Default: `none`
 
 
 전역 변수를 대체합니다. less 옵션에서 --modify-vars='VAR=VALUE' 는 동등을 의미합니다.
@@ -293,13 +300,15 @@ Type: Object , Default: none
 
 ### banner
 
-Type: String , Default: none
+Type: `String` , Default: `none`
 
 
 ***
 
 
-## 사용예
+## Usage Examples
+
+- 사용예
 
 ```javascript
 less: {

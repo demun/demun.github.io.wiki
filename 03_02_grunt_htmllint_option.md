@@ -8,13 +8,13 @@
 
 `Nico Schlömer` 는 3월 4일에 개정판 2 페이지를 편집
 
----
+***
 
 
-## Standard(표준)
+## Standard
 
 
-
+- 표준
 
 
 ### tagname-lowercase
@@ -32,6 +32,8 @@ Level: error
 속성 이름은 소문자여야 한다.
 
 
+
+
 ### attr-value-double-quotes
 
 Level: error
@@ -46,6 +48,7 @@ Level: error
 Level: warning
 
 속성의 값은 비어있지 않고 설정해야 한다.
+
 
 
 
@@ -109,13 +112,13 @@ img, script, link 등의 src 는 값이 있어야 한다.
 
 
 
----
+***
 
 
 
-## Performance(성능)
+## Performance
 
-
+- 성능
 
 
 
@@ -130,13 +133,15 @@ Level: warning
 
 
 
----
+***
 
 
 
 
 
-## Accessibility(접근성)
+## Accessibility
+
+- 접근성
 
 
 
@@ -150,11 +155,13 @@ Level: warning
 
 
 
----
+***
 
 
 
-## Specification(특징)
+## Specification
+
+- 특징
 
 
 

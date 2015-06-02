@@ -12,19 +12,17 @@
 
 `nodemon` 과 `watch` 같은 다수의 작업[multiple blocking tasks](https://www.npmjs.com/package/grunt-concurrent#logconcurrentoutput)을 실행하고 한번에 관찰하는 경우 이 작업은 유용합니다.
 
-Running slow tasks like Coffee and Sass concurrently can potentially improve your build time significantly. 
-This task is also useful if you need to run multiple blocking tasks like nodemon and watch at once.
 
 
 
-## 설치
+## Install
 
 ```shell
 npm install --save-dev grunt-concurrent
 ```
 
 
-## 사용법
+## Usage
 
 ```javascript
 require('load-grunt-tasks')(grunt); // npm install --save-dev load-grunt-tasks 과 같은 겁니다.
@@ -44,20 +42,22 @@ grunt.registerTask('default', ['concurrent:target1', 'concurrent:target2']);
 
 ## Options
 
-#### limit
 
-Type: number
+
+### limit
+
+Type: `number`
 
 Default: Twice the number of CPU cores with a minimum of 2
 
 동시에 실행할 작업을 제한합니다.
 
 
-#### logConcurrentOutput
+### logConcurrentOutput
 
-Type: boolean
+Type: `boolean`
 
-Default: false
+Default: `false`
 
 `logConcurrentOutput` 옵션을 선택적으로 지정하여 동시진행 작업의 출력을 기록 할 수 있습니다.
 

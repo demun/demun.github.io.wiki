@@ -10,7 +10,9 @@
 
 
 
-## 시작
+## Getting Started
+
+- 시작하기
 
 이 플러그인은 `Grunt` ~0.4.0 버젼이상이 필요.
 
@@ -39,8 +41,9 @@ v0.3.x 버젼을 사용하는 경우 `Grunt`를 [업그레이드](http://gruntjs
 
 
 
-## Clean 작업
+## Clean task
 
+- Clean 작업
 
 `grunt clean` 명령으로 이 작업을 실행합니다.
 
@@ -56,17 +59,16 @@ v0.3.x 버젼을 사용하는 경우 `Grunt`를 [업그레이드](http://gruntjs
 
 #### force
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
-This overrides this task from blocking deletion of folders outside current working dir (CWD). Use with caution.
-이 작업은 우선합니다.
-이것은 현재 작업 디렉토리 외부 폴더의 삭제를 차단에서이 작업을 우선합니다.
+이것이 현재 작업하고 있는 디렉터리(CWD)외의 폴더를 지우는 것을 방지하는것으로부터 이 태스크를 무시한다.
 주의해서 사용하세요.
+
 
 
 #### no-write
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 작업이 실행되었지만 실제로 파일을 삭제하지 못한 경우 무슨일이 일어났는지 메시지를 기록합니다.
 

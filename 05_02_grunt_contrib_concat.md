@@ -7,7 +7,9 @@
 
 ***
 
-## 시작
+## Getting Started
+
+- 시작하기
 
 이 플러그인은 `Grunt` ~0.4.0 버젼이상이 필요.
 
@@ -30,7 +32,7 @@ grunt.loadNpmTasks('grunt-contrib-concat');
 
 ***
 
-## Concat 작업
+## Concat task
 
 이 작업은 `grunt concat` 명령을 실행합니다.
 
@@ -44,9 +46,9 @@ grunt.loadNpmTasks('grunt-contrib-concat');
 
 ***
 
-### separator(분리기호)
+### separator
 
-Type: String Default: grunt.util.linefeed
+Type: `String` , Default: `grunt.util.linefeed`
 
 이 문자열로 파일들을 연결한다.
 자바스크립트를 압축하고 합칠경우 구분자로 세미콜론(;)을 사용할 수 있습니다.
@@ -54,7 +56,7 @@ Type: String Default: grunt.util.linefeed
 
 ### banner
 
-Type: String Default: empty string
+Type: `String` Default: `empty string`
 
 이 문자열은 연결된 파일을 시작부분에 추가됩니다. 이것은 기본 옵션인 [grunt.template.precess](https://github.com/gruntjs/grunt-docs/blob/master/grunt.template.md#grunttemplateprocess) 을 이용하여 처리됩니다.
 
@@ -64,7 +66,7 @@ Type: String Default: empty string
 
 ### footer
 
-Type: String Default: empty string
+Type: `String` Default: `empty string`
 
 이 문자열은 연결된 파일을 끝부분에 추가됩니다. 이것은 기본 옵션인 [grunt.template.precess](https://github.com/gruntjs/grunt-docs/blob/master/grunt.template.md#grunttemplateprocess) 을 이용하여 처리됩니다.
 
@@ -75,7 +77,7 @@ Type: String Default: empty string
 
 ### stripBanners
 
-Type: Boolean Object Default: false
+Type: `Boolean` `Object` Default: `false`
 
 소스파일의 자바스크립트 주석 부분을 제거합니다. 
 
@@ -90,7 +92,7 @@ Type: Boolean Object Default: false
 
 ### process
 
-Type: Boolean Object Function Default: false
+Type: `Boolean` `Object` `Function` Default: `false`
 
 [템플릿](https://github.com/gruntjs/grunt-docs/blob/master/grunt.template.md)이나 사용자정의 함수를 합치기전에 처리합니다.
 
@@ -104,7 +106,7 @@ Type: Boolean Object Function Default: false
 
 ### sourceMap
 
-Type: Boolean Default: false
+Type: `Boolean` Default: `false`
 
 `true` 로 지정하면 소스맵을 만듭니다. 소스맵은 대상파일과 함께 생성되며, `.map` 확장자를 가진 동일한 파일이름으로 생성됩니다. 
 
@@ -113,7 +115,7 @@ Type: Boolean Default: false
 
 ### sourceMapName
 
-Type: String Function Default: undefined
+Type: `String` `Function` Default: `undefined`
 
 이름이나 생성된 소스맵의 위치를 정의하며, 소스맵을 작성하는 위치를 문자열로 전달합니다.
 함수를 사용하는 경우, `concat` 대상은 인수로 전달되며, 리턴값은 파일명으로 사용됩니다.
@@ -123,7 +125,7 @@ Type: String Function Default: undefined
 
 ### sourceMapStyle
 
-Type: String Default: embed
+Type: `String` Default: `embed`
 
 생성된 소스지도의 유형을 결정합니다.
 기본값은 임베드된 맵에 직접 소스의 콘텐츠를 놓습니다.
@@ -132,9 +134,13 @@ Type: String Default: embed
 
 
 
-## 사용 예
+## Usage Examples
 
-### 사용자정의 분리기호와 합침
+- 사용 예
+
+### Concatenating with a custom separator
+
+- 사용자정의 분리기호와 합침
 
 이 예제에서, `concat:dist`(`grunt concat` 은 [다중 작업](http://gruntjs.com/creating-tasks#multi-tasks)이기 때문입니다.) 실행하면 세개의 지정된 소스파일(순서대로) 합치고, `;` 로 연결하고 `dist/built.js` 작성하여 출력합니다.
 
@@ -156,7 +162,9 @@ grunt.initConfig({
 
 
 
-## 배너 주석(Banner comments)
+## Banner comments
+
+- 배너 주석
 
 이 예제에서, `concat:dist` 를 실행하면 `src/project.js` 에서 기존 주석을 제거하고, 새로 생성된 주석을 추가하고 합쳐서 `dist/built.js` 를 출력한다
 
@@ -212,7 +220,9 @@ grunt.initConfig({
 
 
 
-## 다중파일 대상(Multiple files per target)
+## Multiple files per target
+
+- 다중파일 대상
 
 앞의 예와같이 이 예에서 `grunt concat` 은 두개의 파일을 만듭니다. <kbd>basic</kbd>버젼은 `main.js` 를 복사해서 `basic.js` 로 만듭니다. 다른 하나는 `main.js` , `extras.js` 를 합쳐서 `dist/with_extras.js` 로 만듭니다.
 
@@ -237,7 +247,9 @@ grunt.initConfig({
 
 
 
-## 동적 파일이름
+## Dynamic filenames
+
+- 동적 파일이름
 
 파일이름은 <kbd><%= %></kbd> 로 구분하며 동적으로 생성할 수 있습니다.
 
@@ -260,7 +272,9 @@ grunt.initConfig({
 ```
 
 
-## 고급 동적 파일이름
+## Advanced dynamic filenames
+
+- 고급 동적 파일이름
 
 더 복잡한 이 예에서, `grunt concat` 은 별도의 두개의 파일을 만듭니다.(<kbd>concat</kbd>은 다중작업을 하기때문에)
 
@@ -291,7 +305,9 @@ grunt.initConfig({
 ```
 
 
-## 잘못 또는 누락된 파일 경고
+## Invalid or Missing Files Warning
+
+- 잘못 또는 누락된 파일 경고
 
 `concat` 작업은 `nonull: true` 로 설정하면 해당파일이 없거나 유효하지 않으면 경고합니다.
 
@@ -313,7 +329,9 @@ grunt.initConfig({
 
 
 
-## 사용자 지정 처리 기능
+## Custom process function
+
+- 사용자 지정 처리 기능
 
 
 당신은 연결(합침)하기전에 사용자정의 처리를 하고자하는 경우, 사용자정의 처리 함수를 사용할 수 있습니다.

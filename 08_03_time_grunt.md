@@ -7,7 +7,7 @@
 ![time-grunt](https://raw.githubusercontent.com/sindresorhus/time-grunt/master/screenshot.png)
 
 
-## 설치
+## Install
 
 
 ```shell
@@ -15,7 +15,7 @@ npm install --save-dev time-grunt
 ```
 
 
-## 사용법
+## Usage
 
 ```javascript
 // Gruntfile.js 
@@ -29,7 +29,9 @@ module.exports = function (grunt) {
 
 
 
-### 선택적 콜밸
+## Optional callback
+
+- 선택적 콜밸
 
 타이밍 통계를 수집할 경우, 콜백에 전달합니다.
 
@@ -46,7 +48,9 @@ require('time-grunt')(grunt, function (stats, done) {
 
 
 
-### 깨끗한 레이아웃
+## Clean layout
+
+- 깨끗한 레이아웃
 
 전체 시간의 1% 미만을 작업할때는 복잡해지지 않도록 숨겨집니다.
 
@@ -54,5 +58,5 @@ require('time-grunt')(grunt, function (stats, done) {
 
 
 
-### License
+## License
 MIT © [Sindre Sorhus](http://sindresorhus.com/)

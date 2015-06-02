@@ -7,7 +7,9 @@
 
 ***
 
-## 시작하기
+## Getting Started
+
+- 시작하기
 
 
 이 플러그인은 `grunt` ~0.4.x 버젼이 필요합니다.
@@ -30,18 +32,20 @@ grunt.loadNpmTasks('grunt-csscomb');
 *****
 
 
-##  "csscomb" 작업
+## The "csscomb" task
 
 
 
 
-### 개요
+### Overview
+
+- 개요
 
 프로젝트의 `Gruntfile`에서 `grunt.initConfig`에 전달된 데이터 오브젝트인 `csscomb` 라는 섹션을 추가합니다.
 
 
 
-```
+```javascript
 grunt.initConfig({
     csscomb: {
         options: {
@@ -56,11 +60,17 @@ grunt.initConfig({
 
 *****
 
+
+
 ### Options
+
+
+
+
 
 #### options.config
 
-Type: String , Default value: null
+Type: `String` , Default `value: null`
 
 `custom-csscomb.json` 파일의 경로를 지정하는데 사용되는 문자열 값입니다.
 
@@ -69,9 +79,12 @@ Type: String , Default value: null
 
 *****
 
-### 사용예
+### Usage Examples
 
-```
+- 사용예
+
+
+```javascript
 grunt.initConfig({
     csscomb: {
         foo: {
@@ -91,12 +104,14 @@ grunt.initConfig({
 
 *****
 
-### 사용자 지정 옵션
+### Custom Options
+
+- 사용자 지정 옵션
 
 당신에게 익숙한 구성을 사용하려는 경우 구성 옵션을 사용자지정에 맞게 설정할 수 있습니다.
 
 
-```
+```javascript
 grunt.initConfig({
     csscomb: {
         dist: {
@@ -113,13 +128,14 @@ grunt.initConfig({
 
 ***
 
-### 동적 매핑
+### Dynamic Mappings
+
+- 동적 매핑
 
 동적매핑으로 추가 속성 디렉토리의 많은 개별 파일을 처리 할 수 있습니다.
 
-You can process many individual files of directory with a few additional properties.
 
-```
+```javascript
 grunt.initConfig({
     csscomb: {
         dynamic_mappings: {

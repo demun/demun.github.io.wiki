@@ -3,12 +3,7 @@
 [grunt-includes 원문](https://github.com/vanetix/grunt-includes)
 
 
-***
-
-
-파일내에 다른 파일을 포함합니다.
-
-grunt ~0.4.0 버젼 이상이 필요함.
+이 플러그인은 `Grunt` ~0.4.0 버젼이상이 필요.
 
 파일내에 다른 파일을 포함하는 grunt 작업입니다.(php 포함)
 
@@ -16,13 +11,15 @@ grunt ~0.4.0 버젼 이상이 필요함.
 
 
 
-
-
----
+***
 
 
 
-## 시작
+## Getting Started
+
+- 시작하기
+
+
 
 프로젝트의 `Gruntfile.js` 에 플러그인을 설치합니다.
 
@@ -38,7 +35,8 @@ grunt.loadNpmTasks('grunt-includes');
 
 [grunt-includes-example](https://github.com/vanetix/grunt-includes-example) 에서 예제를 볼수 있습니다.
 
----
+
+***
 
 
 
@@ -50,7 +48,7 @@ grunt.loadNpmTasks('grunt-includes');
 
 ### flatten
 
-Type: String , Default: false
+Type: `String` , Default: `false`
 
 대상 디렉토리에 있는 모든 파일소스를 병합하여 나열합니다.
 
@@ -62,7 +60,7 @@ Type: String , Default: false
 
 ### banner
 
-Type: String , Default: ''
+Type: `String` , Default: `''`
 
 `grunt.template.process` 로 컴파일된 모든 파일 앞부분에 문자열로 추가됩니다.
 
@@ -72,7 +70,7 @@ Type: String , Default: ''
 
 ### duplicates
 
-Type: Boolean , Default: true
+Type: `Boolean` , Default: `true`
 
 중복으로 포함되는 파일을 허용합니다.
 
@@ -82,7 +80,7 @@ Type: Boolean , Default: true
 
 ### debug
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 디버그 모드로 컴파일합니다.
 
@@ -94,7 +92,7 @@ Type: Boolean , Default: false
 
 ### silent
 
-Type: Boolean , Default: false
+Type: `Boolean` , Default: `false`
 
 성공메시지를 알리지않고 조용히 처리합니다.
 
@@ -105,7 +103,7 @@ Type: Boolean , Default: false
 
 ### includePath
 
-Type: String , Default: ``
+Type: `String` , Default: `''`
 
 포함된 파일의 경로를 지정합니다.
 
@@ -117,7 +115,7 @@ Type: String , Default: ``
 
 ### filenamePrefix
 
-Type: String , Default: ``
+Type: `String` , Default: `''`
 
 파일이름에 정의된 문자열을 접두사로 추가합니다. [Release History 사용중지](https://www.npmjs.com/package/grunt-includes#release-history)
 
@@ -130,7 +128,7 @@ Type: String , Default: ``
 
 ### filenameSuffix
 
-Type: String , Default: ``
+Type: `String` , Default: `''`
 
 파일이름에 정의된 문자열을 접미사로 변경합니다. [Release History 사용중지](https://www.npmjs.com/package/grunt-includes#release-history)
 
@@ -143,7 +141,7 @@ Type: String , Default: ``
 
 ### templateFileRegexp
 
-Type: RegExp , Default: /\{\{\s?file\s?\}\}/
+Type: `RegExp` , Default: `/\{\{\s?file\s?\}\}/`
 
 일치된 템플릿 텍스트를 교체하는 정규 표현식.
 
@@ -155,7 +153,7 @@ Example: Start of template | {{file}} | End of template.
 
 ### template
 
-Type: String
+Type: `String`
 
 템플릿으로 렌더링하면, {{fileName}} 과 {{file}} 를 filename 과 file 로 대체됩니다..
 
@@ -166,7 +164,11 @@ Type: String
 
 ### includeRegexp
 
-Type: RegExp , Default: /^(\s*)include\s+"(\S+)"\s*$/ Matches: include "some/file.html"
+Type: `RegExp`
+
+Default: `/^(\s*)include\s+"(\S+)"\s*$/` 
+
+Matches: `include "some/file.html"`
 
 include 문을 찾기 위해 사용되는 정규 표현식을 설정합니다.
 
@@ -181,12 +183,12 @@ include 문을 찾기 위해 사용되는 정규 표현식을 설정합니다.
 
 
 
+***
 
 
----
+## Usage
 
-
-## 사용법
+- 사용법
 
 당신은 `html` 템플릿을 구성하는데 이 플러그인을 사용할 수 있습니다.
 
@@ -237,4 +239,18 @@ watch: {
 
 ```
 
-[릴리즈 내역](https://www.npmjs.com/package/grunt-includes#release-history) 과 [라이센스](https://www.npmjs.com/package/grunt-includes#license-mit) 원문 참고.
+
+## Troubleshooting
+
+- 문제해결
+
+그런트가 잘못된 위치에 파일을 잘못 복사합니다.
+
+당신은 `src`, `dest`, `cwd` 객체를 멀티 태스크로 사용하는 경우, 파일을 배열 형식으로 사용하는식으로 배열을 제공해야합니다.
+
+당신이 파일을 `{src : ...}` 식으로 설정하여 그것을 나타내는 경우,  파일 형식 객체를 `src`, `dest`, `cwd` 디렉토리에 인공 결과물을 복사하는등, 그런트는 잘못 해석됩니다.
+
+이는 멀티 태스크 사용에 영향을 미칠 것입니다.
+
+
+- [릴리즈 내역](https://www.npmjs.com/package/grunt-includes#release-history) 과 [라이센스](https://www.npmjs.com/package/grunt-includes#license-mit) 원문 참고.
