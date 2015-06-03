@@ -21,8 +21,8 @@
 - [02_00_grunt_소개](https://github.com/demun/demun.github.com/wiki/02_00_grunt_소개)
 - [03_00_html_task](https://github.com/demun/demun.github.com/wiki/03_00_html_task)
 	- [03_01_grunt_includes](https://github.com/demun/demun.github.com/wiki/03_01_grunt_includes)
-	- [03_02_grunt_htmllint](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmllint)
-	- [03_02_grunt_htmllint_option](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmllint_option)
+	- [03_02_grunt_htmlhint](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmlhint)
+	- [03_02_grunt_htmlhint_option](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmlhint_option)
 - [04_00_css_task](https://github.com/demun/demun.github.com/wiki/04_00_css_task)
 	- [04_01_grunt_contrib_less](https://github.com/demun/demun.github.com/wiki/04_01_grunt_contrib_less)
 	- [04_02_grunt_contrib_csslint](https://github.com/demun/demun.github.com/wiki/04_02_grunt_contrib_csslint)
@@ -68,7 +68,7 @@
 
 ### 03_00_html_task
 
-`html` 작업인 `includes` , `htmllint` 모듈의 사용방법 및 예제를 소개합니다.
+`html` 작업인 `includes` , `htmlhint` 모듈의 사용방법 및 예제를 소개합니다.
 
 
 ### 04_00_css_task

@@ -1,8 +1,8 @@
 # 3.html task
 
-`html` 작업인 `includes` , `htmllint` 모듈의 사용방법 및 예제입니다.
+`html` 작업인 `includes` , `htmlhint` 모듈의 사용방법 및 예제입니다.
 
-`html task` 에서는 `includes` , `htmllint` 등의 플러그인을 통해서 `html` 을 만듭니다.
+`html task` 에서는 `includes` , `htmlhint` 등의 플러그인을 통해서 `html` 을 만듭니다.
 
 
 예제에서 `html` 을 생성하는 `docs` 의 폴더구조는 아래와 같습니다.
@@ -65,9 +65,9 @@ htmlhint: {
 
 * 관련 문서를 참고세요.
 
-[03_02_grunt_htmllint](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmllint)
+[03_02_grunt_htmlhint](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmlhint)
 
-[03_02_grunt_htmllint_option](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmllint_option)
+[03_02_grunt_htmlhint_option](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmlhint_option)
 
 
 
@@ -121,6 +121,7 @@ include "../include/head.html"
 [03_01_grunt_includes](https://github.com/demun/demun.github.com/wiki/03_01_grunt_includes)
 
 
+***
 
 - 이전글 [02_00_grunt_소개](https://github.com/demun/demun.github.com/wiki/02_00_grunt_소개)
 - 다음글 [03_01_grunt_includes](https://github.com/demun/demun.github.com/wiki/03_01_grunt_includes)
