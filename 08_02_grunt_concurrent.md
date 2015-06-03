@@ -53,6 +53,7 @@ Default: Twice the number of CPU cores with a minimum of 2
 동시에 실행할 작업을 제한합니다.
 
 
+
 ### logConcurrentOutput
 
 Type: `boolean`

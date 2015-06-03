@@ -9,7 +9,7 @@
 
 
 
----
+***
 
 
 
@@ -123,7 +123,7 @@ Gruntfile의 내부 구성요소입니다.
 아래는 `Gruntfile.js` 의 아주 간단한 예제입니다.
 
 
-```shell
+```javascript
 module.exports = function(grunt) {
 
   // 가) 프로젝트 환경설정.
@@ -144,7 +144,7 @@ module.exports = function(grunt) {
 Grunt 가이드에서 만드는 전체 로직은 아래와 같습니다.
 
 
-```shell
+```javascript
 module.exports = function(grunt) {
 
   // 가) 프로젝트 환경설정.

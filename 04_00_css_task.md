@@ -46,7 +46,7 @@ less: {
 
 `Gruntfile.js` 에서 사용하는 예제는 아래와 같습니다.
 
-```javascrip
+```javascirpt
 csslint: {
     options: {
         csslintrc: 'gruntConfig/.csslintrc'

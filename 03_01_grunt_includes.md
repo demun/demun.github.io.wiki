@@ -192,8 +192,8 @@ include 문을 찾기 위해 사용되는 정규 표현식을 설정합니다.
 
 당신은 `html` 템플릿을 구성하는데 이 플러그인을 사용할 수 있습니다.
 
-```
 
+```javascript
 includes: {
     files: {
         src: ['path/to/foo.html', 'path/to/bar.html'], // Source files 
@@ -206,15 +206,13 @@ includes: {
         }
     }
 }
-
 ```
 
 
 또는 정적으로 파일을 구성할 수 있습니다.
 
 
-```
-
+```javascript
 includes: {
     js: {
         options: {
@@ -236,7 +234,6 @@ watch: {
         tasks: ['includes:js', 'jshint']
     },
 },
-
 ```
 
 

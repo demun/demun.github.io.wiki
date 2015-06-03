@@ -23,10 +23,17 @@ dest 파일보다 새로운
 만일 이전에 Grunt를 사용한 경험이 없다면 gruntfile.js를 어떻게 생성하는가와 설치방법, 플러그인의 사용법등을 설명하고 있는 그런트 시작하기 가이드를 꼭 읽어보기 바란다.
 
 그 내용을 숙지했다면 아래의 명령어로 이 플러그인을 설치할 수 있을것이다.
+
+```shell
 npm install grunt-newer --save-dev
+```
 
 그리고 플러그인이 설치되면 아래 자바스크립트 문구와 같이 gruntfile.js에 나타날 것이다.
+
+```shell
 grunt.loadNpmTasks('grunt-newer');
+```
+
 
 
 ## The newer task
