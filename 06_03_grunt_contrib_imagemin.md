@@ -165,3 +165,14 @@ grunt.registerTask('default', ['imagemin']);
 
 
 ## [Release History](https://www.npmjs.com/package/grunt-contrib-imagemin#release-history)
+
+
+
+
+
+***
+
+- 이전글 [06_02_grunt_contrib_copy](https://github.com/demun/demun.github.com/wiki/06_02_grunt_contrib_copy)
+- 다음글 [07_00_watch_task](https://github.com/demun/demun.github.com/wiki/07_00_watch_task)
+
+

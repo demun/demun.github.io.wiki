@@ -254,3 +254,8 @@ watch: {
 
 
 - [릴리즈 내역](https://www.npmjs.com/package/grunt-includes#release-history) 과 [라이센스](https://www.npmjs.com/package/grunt-includes#license-mit) 원문 참고.
+
+
+- 이전글 [03_00_html_task](https://github.com/demun/demun.github.com/wiki/03_00_html_task)
+- 다음글 [03_02_grunt_htmllint](https://github.com/demun/demun.github.com/wiki/03_02_grunt_htmllint)
+

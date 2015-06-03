@@ -180,3 +180,14 @@ imagemin: {
 * 관련 문서를 참고세요.
 
 [06_03_grunt_contrib_imagemin](https://github.com/demun/demun.github.com/wiki/06_03_grunt_contrib_imagemin)
+
+
+
+
+***
+
+- 이전글 [05_03_grunt_contrib_uglify](https://github.com/demun/demun.github.com/wiki/05_03_grunt_contrib_uglify)
+- 다음글 [06_01_grunt_contrib_clean](https://github.com/demun/demun.github.com/wiki/06_01_grunt_contrib_clean)
+
+
+

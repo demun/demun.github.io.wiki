@@ -466,5 +466,10 @@ grunt.registerTask('jasmine-server', 'start web server for jasmine tests in brow
 ```
 
 
-## [릴리즈내역]()
+
+
+***
+
+- 이전글 [07_01_grunt_contrib_watch](https://github.com/demun/demun.github.com/wiki/07_01_grunt_contrib_watch)
+- 다음글 [08_00_최적화](https://github.com/demun/demun.github.com/wiki/08_00_최적화)
 

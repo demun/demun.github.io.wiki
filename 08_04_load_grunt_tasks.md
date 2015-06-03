@@ -186,7 +186,12 @@ Values: `'dependencies'`, `'devDependencies'`, `'peerDependencies'`, `'optionalD
 
 
 
-### License
 
-MIT © [Sindre Sorhus](http://sindresorhus.com/)
+
+***
+
+- 이전글 [08_03_time_grunt](https://github.com/demun/demun.github.com/wiki/08_03_time_grunt)
+- 다음글 [09_00_task_실행](https://github.com/demun/demun.github.com/wiki/09_00_task_실행)
+
+
 

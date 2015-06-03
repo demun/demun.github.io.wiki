@@ -83,3 +83,13 @@ connect: {
 * 관련 문서를 참고세요.
 
 [07_02_grunt_contrib_connect](https://github.com/demun/demun.github.com/wiki/07_02_grunt_contrib_connect)
+
+
+
+
+***
+
+- 이전글 [06_03_grunt_contrib_imagemin](https://github.com/demun/demun.github.com/wiki/06_03_grunt_contrib_imagemin)
+- 다음글 [07_01_grunt_contrib_watch](https://github.com/demun/demun.github.com/wiki/07_01_grunt_contrib_watch)
+
+

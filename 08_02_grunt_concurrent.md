@@ -86,6 +86,9 @@ grunt.registerTask('default', ['concurrent:target']);
 
 
 
-### License
-MIT © [Sindre Sorhus](http://sindresorhus.com/)
+
+***
+
+- 이전글 [08_01_grunt_newer](https://github.com/demun/demun.github.com/wiki/08_01_grunt_newer)
+- 다음글 [08_03_time_grunt](https://github.com/demun/demun.github.com/wiki/08_03_time_grunt)
 

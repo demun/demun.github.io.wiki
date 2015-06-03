@@ -58,5 +58,10 @@ require('time-grunt')(grunt, function (stats, done) {
 
 
 
-## License
-MIT © [Sindre Sorhus](http://sindresorhus.com/)
+
+
+***
+
+- 이전글 [08_02_grunt_concurrent](https://github.com/demun/demun.github.com/wiki/08_02_grunt_concurrent)
+- 다음글 [08_04_load_grunt_tasks](https://github.com/demun/demun.github.com/wiki/08_04_load_grunt_tasks)
+

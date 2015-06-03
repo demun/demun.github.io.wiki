@@ -613,3 +613,12 @@ grunt.initConfig({
 ```
 
 ## [릴리즈 내역](https://www.npmjs.com/package/grunt-contrib-uglify#release-history)
+
+
+
+
+***
+
+- 이전글 [05_02_grunt_contrib_concat](https://github.com/demun/demun.github.com/wiki/05_02_grunt_contrib_concat)
+- 다음글 [06_00_others_task](https://github.com/demun/demun.github.com/wiki/06_00_others_task)
+

@@ -117,3 +117,13 @@ clean: {
 
 "Compact" 와 "파일 배열" 형식은 숨겨진 파일, 프로세스 동적 매핑등을 다루는데 몇 가지 추가 속성을 지원합니다.
 
+
+
+
+
+***
+
+- 이전글 [06_00_others_task](https://github.com/demun/demun.github.com/wiki/06_00_others_task)
+- 다음글 [06_02_grunt_contrib_copy](https://github.com/demun/demun.github.com/wiki/06_02_grunt_contrib_copy)
+
+

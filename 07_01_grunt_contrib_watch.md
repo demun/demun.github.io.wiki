@@ -583,3 +583,14 @@ grunt.initConfig({
 
 
 ## [릴리즈내역](https://www.npmjs.com/package/grunt-contrib-watch#release-history)
+
+
+
+
+
+***
+
+- 이전글 [07_00_watch_task](https://github.com/demun/demun.github.com/wiki/07_00_watch_task)
+- 다음글 [07_02_grunt_contrib_connect](https://github.com/demun/demun.github.com/wiki/07_02_grunt_contrib_connect)
+
+
