@@ -77,13 +77,13 @@
 
 
 
-### 5.javascript task
+### 05_00_javascript_task
 
 `javascript` 작업인 `jshint` , `concat` , `uglify` 모듈의 사용방법 및 예제를 소개합니다.
 
 
 
-### 05_00_javascript_task
+### 06_00_others_task
 
 `clean` , `copy` , `imagemin` 폴더와 파일을 복사, 삭제하고, 이미지를 최적화하는 모듈의 사용방법 및 예제를 소개합니다.
 
