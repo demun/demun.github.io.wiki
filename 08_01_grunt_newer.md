@@ -24,13 +24,13 @@ dest 파일보다 새로운
 
 그 내용을 숙지했다면 아래의 명령어로 이 플러그인을 설치할 수 있을것이다.
 
-```shell
+```
 npm install grunt-newer --save-dev
 ```
 
 그리고 플러그인이 설치되면 아래 자바스크립트 문구와 같이 gruntfile.js에 나타날 것이다.
 
-```shell
+```
 grunt.loadNpmTasks('grunt-newer');
 ```
 

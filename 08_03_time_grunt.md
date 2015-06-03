@@ -10,7 +10,7 @@
 ## Install
 
 
-```shell
+```
 npm install --save-dev time-grunt
 ```
 

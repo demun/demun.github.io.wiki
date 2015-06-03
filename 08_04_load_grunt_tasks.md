@@ -34,7 +34,7 @@ require('load-grunt-tasks')(grunt);
 
 ### 설치
 
-```shell
+```
 npm install --save-dev load-grunt-tasks
 ```
 

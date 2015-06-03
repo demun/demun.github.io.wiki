@@ -20,13 +20,13 @@
 
 이 과정에 익숙하다면, 당신은 다음 명령으로 이 플러그인을 설치할 수 있습니다:
 
-```shell
+```
 npm install grunt-contrib-copy --save-dev
 ```
 
 플러그인이 설치되면, Gruntfile 내에서 자바스크립트의 코드로 아래의 명령을 사용할 수 있습니다 :
 
-```shell
+```
 grunt.loadNpmTasks('grunt-contrib-copy');
 ```
 
@@ -125,7 +125,7 @@ copy: {
 
 여기에 다음 파일 트리의 몇 가지 추가적인 예는 다음과 같습니다.
 
-```shell
+```
 $ tree -I node_modules
 .
 ├── Gruntfile.js
@@ -150,7 +150,7 @@ copy: {
 },
 ```
 
-```shell
+```
 $ grunt copy
 "copy:main" 작업 실행
 1개 디렉토리 생성, 1개 파일 복사
@@ -190,7 +190,7 @@ copy: {
 },
 ```
 
-```shell
+```
 $ grunt copy
 Running "copy:main" (copy) task
 Copied 2 files
@@ -261,7 +261,7 @@ copy: {
 
 이 출력을 제공합니다 :
 
-```shell
+```
 $ grunt copy
 "copy:main" 작업 실행
 Warning: "not-there" 파일을 읽을 수 없습니다 (Error code: ENOENT). Use --force to continue.

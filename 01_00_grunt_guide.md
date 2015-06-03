@@ -117,7 +117,7 @@
 - node_modules 폴더는 그런트 모듈 폴더입니다.
 
 
-```shell
+```
 +---app
 |   +---docs
 |   |   +---html

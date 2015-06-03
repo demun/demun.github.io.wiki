@@ -12,13 +12,13 @@ CSS를 파싱하고 데이터베이스를 이용하여 사전 지정한 CSS속�
 이 플러그인은 Grunt~0.4.0을 필요로 한다.
 만일 이전에 Grunt를 사용한 경험이 없다면, [Gruntfile](http://gruntjs.com/sample-gruntfile)을 어떻게 생성하는가와 설치방법, 플러그인의 사용법 등을  설명하고 있는 [그런트 시작하기 가이드](http://gruntjs.com/getting-started)를 꼭 읽어보기 바란다. 그내용을 숙지했다면 아래의  명령어로 이 플러그인을 설치할 수 있을것이다.
 
-```shell
+```
 npm install grunt-autoprefixer --save-dev  
 ```
 
 플러그인이 설치되면, Gruntfile 내에서 자바스크립트의 코드로 아래의 명령을 사용할 수 있습니다 :
 
-```shell
+```
 grunt.loadNpmTasks('grunt-autoprefixer');  
 ```
 
@@ -74,7 +74,7 @@ options: {
 아니면 프로젝트 루트에 browserslist라는 이름의 글로벌 config 파일을 사용할 수 있다.
 
 
-```shell
+```
 # Browsers that we support
 
 > 5% in US
@@ -184,7 +184,7 @@ options: {
 
 ### Updating prefixes database
 
-```shell
+```
 npm update caniuse-db
 ```
 

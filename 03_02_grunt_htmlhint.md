@@ -18,13 +18,13 @@
 
 이 과정에 익숙하다면, 당신은 다음 명령으로 이 플러그인을 설치할 수 있습니다:
 
-```shell
+```
 npm install grunt-htmlhint --save-dev
 ```
 
 플러그인이 설치되면, Gruntfile 내에서 자바스크립트의 코드로 아래의 명령을 사용할 수 있습니다 :
 
-```shell
+```
 grunt.loadNpmTasks('grunt-htmlhint');
 ```
 

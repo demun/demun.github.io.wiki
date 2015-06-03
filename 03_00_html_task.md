@@ -7,7 +7,7 @@
 
 예제에서 `html` 을 생성하는 `docs` 의 폴더구조는 아래와 같습니다.
 
-```shell
+```
 +---docs
 |   +---html
 |   |   +---category1

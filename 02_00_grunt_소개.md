@@ -55,7 +55,7 @@ grunt 는 프로젝트 자동화를 위한 `task(작업)` 단위로 실행되는
 
 `Grunt`를 사용하려면 먼저 콘솔 어디서나 실행할 수 있는 `Grunt's Command line interface (CLI)`를 설치해야 합니다.
 
-```shell
+```
 npm install -g grunt-cli
 ```
 
@@ -94,7 +94,7 @@ task를 설정하거나 정의하고 Grunt 플러그인을 불러오는데 사�
 
 여기 예제에서는 프로젝트 폴더이름을 `grunt-template` 이라고 하고 폴더 안으로 들어가서 `npm init` 을 칩니다.
 
-```shell
+```
 npm init
 ```
 

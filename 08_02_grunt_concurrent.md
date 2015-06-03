@@ -17,7 +17,7 @@
 
 ## Install
 
-```shell
+```
 npm install --save-dev grunt-concurrent
 ```
 
