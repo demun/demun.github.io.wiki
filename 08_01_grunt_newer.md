@@ -163,7 +163,7 @@ default: `null`
     - target - `string` 현재 가동중인 타겟.
     - path - `string` "older"(아래의 시간이후 수정되지 않은…)를 나타내는 src파일에 대한 경로.
     - time - `Date` 비교시간. `dest`파일의 태스크를 위해 이것은 `dest`파일의 수정 시간이다. `dest`파일이 없는 태스크를 위하여 이것은 같은 태스크의 최종 성공 실행시간이다.
-- include - `function(boolean)` 이 src 파일이 포함되어져야 하는지에 대해 확인 시켜주는 콜백(재호출).
+- include - `function(boolean)` 이 `src` 파일이 포함되어져야 하는지에 대해 확인 시켜주는 콜백(재호출).
 
 
 
@@ -189,7 +189,6 @@ override 옵션에 대한 사용예:
 
 - 알려드립니다.
 
-Please [submit an issue](https://github.com/tschaub/grunt-newer/issues) if you encounter any trouble. Contributions or suggestions for improvements welcome!
 
 만일 어떠한 문제점이 발견되면 [이슈사항](https://github.com/tschaub/grunt-newer/issues)을 보내주세요.
 개선을 위한 기부나 제안을 환영합니다.
@@ -201,19 +200,16 @@ Please [submit an issue](https://github.com/tschaub/grunt-newer/issues) if you e
 
 - 알려진 제한 사항
 
-newer태스크는 src/dest 매핑(http://gruntjs.com/configuring-tasks#files)을 명시하기 위해 Grunt의 형식에 의존한다. 따라서 이것은 2가지 타입의 태스크와 함께 작동되리라 보면 된다.
+`newer`태스크는 [src/dest 매핑](http://gruntjs.com/configuring-tasks#files)을 명시하기 위해 `Grunt`의 형식에 의존한다. 따라서 이것은 2가지 타입의 태스크와 함께 작동되리라 보면 된다.
 
-The newer task relies on Grunt's convention for specifying [src/dest mappings](http://gruntjs.com/configuring-tasks#files). So it should be expected to work with two types of tasks:
-
-1) Tasks that specify both src and dest files. In this case, the task prefixed by newer will be configured to run with src files that are newer than the corresponding dest file (based on the mtime of files).
-
-2) Tasks that specify only src files. In this case, the task prefixed by newer will be configured to run with src files that are newer than the previous successful run of the same task.
-
-The newer task will not work as a prefix for the following tasks:
-
-- [grunt-rsync](http://npmjs.org/package/grunt-rsync) - Though this task specifies src and dest files, the dest file is not generated based on src files (instead it is a directory).
+1) `src`파일과 `dest`파일 모두를 명시하는 태스크. 이 경우에는 `newer`에 의해 프리픽스(접두어화?)된 태스크가 대응되는 `dest`파일보다 새로운 `src`파일과 함께 실행될수 있도록 설정될것이다.(파일의 `mtime`을 근거로한)
 
 
+2) `src`파일만을 명시하는 태스크. 이 경우에는 `newer`에 의해 프리픽스(접두어화?)된 태스크가 동일 태스크의 이전 성공적인 실행파일보다 새로운 `src`파일을 수용하기 위해 설정되어 질것이다.
+
+`newer` 태스크는 다음 작업의 접두사로 작동하지 않습니다 :
+
+- [grunt-rsync](http://npmjs.org/package/grunt-rsync) - 이 태스크가 `src`파일과 `dest`파일을 명시할지라도 `dest` 파일은 `src`파일을 근거로 하여 생성되지는 않는다.(대신 그것은 디렉토리이다)
 
 
 ***
