@@ -9,7 +9,7 @@ Grunt 태스크를 가동시키려면 성공적으로 실행된 최종 파일 �
 
 새로운 newer파일들 하고만 함께 실행되도록 Grunt 태스크를 설정하라
 
-시놉시스: newer 태스크가 또다른 태스크를 src파일(a, b)들과 함께 실행하기 위해 환경설정을 할것이다.
+Synopsis: newer 태스크가 또다른 태스크를 src파일(a, b)들과 함께 실행하기 위해 환경설정을 할것이다.
 dest 파일보다 새로운 
 최종 성공적으로 실행된 파일보다 새로운(dest파일이 없을 경우..)
 
@@ -122,7 +122,8 @@ grunt.loadNpmTasks('grunt-newer');
 
 ## Options for the newer task
 
-In most cases, you shouldn't need to add any special configuration for the newer task. Just grunt.loadNpmTasks('grunt-newer') and you can use newer as a prefix to your other tasks. The options below are available for advanced usage.
+대부분의 경우 `newer` 태스크를 위해 어떤 특별한 설정을 더할 필요가 없다.
+`grunt.loadNpmTasks('grunt-newer')` 그리고 newer를 접미사로서 다른 태스크에 사용할 수 있다. 아래의 옵션들은 고급사용과정에서 사용할 수 있다. 
 
 
 ### options.cache
@@ -130,8 +131,11 @@ In most cases, you shouldn't need to add any special configuration for the newer
 type: `string`
 default: `node_modules/grunt-newer/.cache`
 
-To keep track of timestamps for successful runs, the newer task writes to a cache directory. The default is to use a .cache directory within the grunt-newer installation directory. If you need timestamp info to be written to a different location, configure the task with a cache option.
-Example use of the cache option:
+성공적인 실행을 위한 타임스탬프를 지속적으로 추적하기 위하여 `newer`태스크는 캐쉬 디렉토리에 기록한다. `grunt-newer`가 설치된 디렉터리에 `.cache` 디렉터리를 사용하는 것이 기본값이다.
+만일 타임스탬프에 대한 정보가 다른 위치에 쓰여지길 원한다면 태스크의 캐쉬옵션을 설정하라.
+
+`cache` 옵션에 대한 사용예:
+
 
 ```javascript
 grunt.initConfig({
@@ -148,16 +152,22 @@ grunt.initConfig({
 type: `function(Object, function(boolean))`
 default: `null`
 
-The newer task determines which files to include for a specific task based on file modification time. There are occassions where you may want to include a file even if it has not been modified. For example, if a LESS file imports some other files, you will want to include it if any of the imports have been modified. To support this, you can provide an override function that takes two arguments:
+`newer`태스크가 파일 수정시간에 근거한 특정 태스크를 위해 포함한 파일을 결정한다.
+파일이 수정이 안되었음에도 불구하고 어떤곳에 파일을 포함하고 싶을때가 발생한다.
+예를들어 LESS파일이 몇몇 다른 파일을 이입하고 싶을때 어떠한 이입된 파일이 수정이 된다면 그것을 포함하고자 할 것이다.
+이내용을 살펴보기 위해 2개의 인수를 가진 무효화 기능을 제공할수 있다.
+
 
 - details - `Object`
-    - task - `string` The currently running task name.
-    - target - `string` The currently running target name.
-    - path - `string` The path to a src file that appears to be "older" (not modified since the time below).
-    - time - Date The comparison time. For tasks with dest files, this is the modification time of the dest file. For tasks without dest files, this is the last successful run time of the same task.
-- include - `function(boolean)` A callback that determines whether this src file should be included. Call with true to include or false to exclude the file.
+    - task - `string` 현재 가동중인 태스크 명.
+    - target - `string` 현재 가동중인 타겟.
+    - path - `string` "older"(아래의 시간이후 수정되지 않은…)를 나타내는 src파일에 대한 경로.
+    - time - `Date` 비교시간. `dest`파일의 태스크를 위해 이것은 `dest`파일의 수정 시간이다. `dest`파일이 없는 태스크를 위하여 이것은 같은 태스크의 최종 성공 실행시간이다.
+- include - `function(boolean)` 이 src 파일이 포함되어져야 하는지에 대해 확인 시켜주는 콜백(재호출).
 
-Example use of the override option:
+
+
+override 옵션에 대한 사용예:
 
 ```javascript
   grunt.initConfig({
@@ -177,10 +187,21 @@ Example use of the override option:
 
 ## That's it
 
+- 알려드립니다.
+
 Please [submit an issue](https://github.com/tschaub/grunt-newer/issues) if you encounter any trouble. Contributions or suggestions for improvements welcome!
+
+만일 어떠한 문제점이 발견되면 [이슈사항](https://github.com/tschaub/grunt-newer/issues)을 보내주세요.
+개선을 위한 기부나 제안을 환영합니다.
+
+
 
 
 ## Known limitations
+
+- 알려진 제한 사항
+
+newer태스크는 src/dest 매핑(http://gruntjs.com/configuring-tasks#files)을 명시하기 위해 Grunt의 형식에 의존한다. 따라서 이것은 2가지 타입의 태스크와 함께 작동되리라 보면 된다.
 
 The newer task relies on Grunt's convention for specifying [src/dest mappings](http://gruntjs.com/configuring-tasks#files). So it should be expected to work with two types of tasks:
 
