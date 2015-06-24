@@ -241,7 +241,7 @@ Type: `Boolean` , Default: `false`
 
 Type: `Boolean` , Default: `false`
 
-객체 속성 이름 `mangling`을 사용할때 이 플래그를 사용하십시오.
+객체 속성 이름으로 `mangling`을 플래그로 사용합니다.
 
 
 #### reserveDOMProperties
