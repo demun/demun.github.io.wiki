@@ -1,4 +1,4 @@
-# grunt-contrib-csslint
+# csslint 옵션
 
 [grunt-contrib-csslint 원문](https://github.com/gruntjs/grunt-contrib-csslint)
 
