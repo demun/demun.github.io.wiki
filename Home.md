@@ -1,43 +1,36 @@
 # demun 의 대문페이지
 
-- [[01_00_grunt_guide]] 그런트 가이드 문서
 
-
-
-- [[Home]]
-- [[01_00_grunt_guide]]
-- [02_00_grunt_소개](02_00_grunt_소개.md)
-- [03_00_html_task](03_00_html_task.md)
-- [03_01_grunt_includes](03_01_grunt_includes.md)
-- [03_02_grunt_htmlhint](03_02_grunt_htmlhint.md)
-- [03_02_grunt_htmlhint_option](03_02_grunt_htmlhint_option.md)
-- [04_00_css_task](04_00_css_task.md)
-- [04_01_grunt_contrib_compass](04_01_grunt_contrib_compass.md)
-- [04_01_grunt_contrib_less](04_01_grunt_contrib_less.md)
-- [04_02_grunt_contrib_csslint](04_02_grunt_contrib_csslint.md)
-- [04_03_grunt_autoprefixer](04_03_grunt_autoprefixer.md)
-- [04_04_grunt_csscomb](04_04_grunt_csscomb.md)
-- [04_05_grunt_contrib_cssmin](04_05_grunt_contrib_cssmin.md)
-- [05_00_javascript_task](05_00_javascript_task.md)
-- [05_01_grunt_contrib_jshint](05_01_grunt_contrib_jshint.md)
-- [05_02_grunt_contrib_concat](05_02_grunt_contrib_concat.md)
-- [05_03_grunt_contrib_uglify](05_03_grunt_contrib_uglify.md)
-- [06_00_others_task](06_00_others_task.md)
-- [06_01_grunt_contrib_clean](06_01_grunt_contrib_clean.md)
-- [06_02_grunt_contrib_copy](06_02_grunt_contrib_copy.md)
-- [06_03_grunt_contrib_imagemin](06_03_grunt_contrib_imagemin.md)
-- [07_00_watch_task](07_00_watch_task.md)
-- [07_01_grunt_contrib_watch](07_01_grunt_contrib_watch.md)
-- [07_02_grunt_contrib_connect](07_02_grunt_contrib_connect.md)
-- [08_00_최적화](08_00_최적화.md)
-- [08_01_grunt_newer](08_01_grunt_newer.md)
-- [08_02_grunt_concurrent](08_02_grunt_concurrent.md)
-- [08_03_time_grunt](08_03_time_grunt.md)
-- [08_04_load_grunt_tasks](08_04_load_grunt_tasks.md)
-- [09_00_task_실행](09_00_task_실행)
-
-
-
-
+- 첫페이지 [[Home]]
+- 그런트 가이드 문서 [[01_00_grunt_guide]]
+- Grunt 소개 [[02_00_grunt_소개]]
+- html 작업 [[03_00_html_task]]
+- include 플러그인-html 파일 인클루드 [[03_01_grunt_includes]]
+- htmlhint 플러그인-html 오류구문검사 [[03_02_grunt_htmlhint]]
+- htmlhint 옵션-html 오류구문검사 규칙 [[03_02_grunt_htmlhint_option]]
+- CSS 작업 [[04_00_css_task]]
+- compass 플러그인 [[04_01_grunt_contrib_compass]]
+- less 플러그인 [[04_01_grunt_contrib_less]]
+- csslint 플러그인-css 오류구문검사 [[04_02_grunt_contrib_csslint]]
+- autoprefixer 플러그인-벤더프리픽스 [[04_03_grunt_autoprefixer]]
+- csscomb 플러그인-css 속성 우선순위 [[04_04_grunt_csscomb]]
+- cssmin 플러그인-css 압축 [[04_05_grunt_contrib_cssmin]]
+- 자바스크립트 작업 [[05_00_javascript_task]]
+- jshint 플러그인-자바스크립트 오류구문검사 [[05_01_grunt_contrib_jshint]]
+- concat 플러그인-자바스크립트 파일 병합 [[05_02_grunt_contrib_concat]]
+- uglify 플러그인-자바스크립트 파일 압축 [[05_03_grunt_contrib_uglify]]
+- 기타 작업 [[06_00_others_task]]
+- clean 플러그인-폴더 및 파일삭제 [[06_01_grunt_contrib_clean]]
+- copy 플러그인-폴더 및 파일복사 [[06_02_grunt_contrib_copy]]
+- imagemin 플러그인-이미지최적화 [[06_03_grunt_contrib_imagemin]]
+- 파일변경감시 작업 [[07_00_watch_task]]
+- watch 플러그인-파일변경감시 [[07_01_grunt_contrib_watch]]
+- connect 플러그인-개발서버오픈 [[07_02_grunt_contrib_connect]]
+- 최적화 작업 [[08_00_최적화]]
+- newer 플러그인-변경된 부분만 작업 [[08_01_grunt_newer]]
+- concurrent 플러그인-병렬로 작업 [[08_02_grunt_concurrent]]
+- time-grunt 플러그인-작업시간노출 [[08_03_time_grunt]]
+- grunt-tasks 플러그인-grunt플러그인 자동로드 [[08_04_load_grunt_tasks]]
+- 작업 빌드 [[09_00_task_실행]]
 
 
